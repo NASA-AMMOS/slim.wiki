@@ -63,4 +63,17 @@
 | [NASA-AMMOS](https://github.com/NASA-AMMOS) | [slim](https://github.com/NASA-AMMOS/slim) | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | [NASA-AMMOS](https://github.com/NASA-AMMOS) | [labelocity](https://github.com/NASA-AMMOS/labelocity) | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
 | [NASA-AMMOS](https://github.com/NASA-AMMOS) | [slim-detect-secrets](https://github.com/NASA-AMMOS/slim-detect-secrets) | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| [NASA-AMMOS](https://github.com/NASA-AMMOS) | [slim-config-detect-secrets](https://github.com/NASA-AMMOS/slim-config-detect-secrets) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| [NASA-AMMOS](https://github.com/NASA-AMMOS) | [slim-config-detect-secrets](https://github.com/NASA-AMMOS/slim-config-detect-secrets) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |  
+  
+**NOTE** that the following repositories restrict branching, forking and proposing pull requests, rendering it impossible to propose documentation updates: 
+* NASA-AMMOS/aerie-modeling-tutorial -- FORKING DISABLED
+* NASA-AMMOS/aerie-release -- FORKING DISABLED
+* NASA-AMMOS/aerie-simple-model-data -- FORKING DISABLED
+* NASA-AMMOS/aerie-simple-model-geometry -- FORKING DISABLED
+* NASA-AMMOS/aerie-simple-model-instrument -- FORKING DISABLED
+* NASA-AMMOS/aerie-simple-model-locomotion -- FORKING DISABLED
+* NASA-AMMOS/aerie-simple-model-power -- FORKING DISABLED
+* NASA-AMMOS/aerie-simple-model-telecom -- FORKING DISABLED
+* NASA-AMMOS/aerie-team -- FORKING DISABLED
+* NASA-AMMOS/decisiontformtmp -- FORKING DISABLED
+* NASA-AMMOS/mms-aerie -- FORKING DISABLED
