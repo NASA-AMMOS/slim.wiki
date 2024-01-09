@@ -62,7 +62,7 @@
 | [NASA-AMMOS](https://github.com/NASA-AMMOS) | [MMTC](https://github.com/NASA-AMMOS/MMTC) | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ |
 | [NASA-AMMOS](https://github.com/NASA-AMMOS) | [MCWS](https://github.com/NASA-AMMOS/MCWS) | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ |
 | [NASA-AMMOS](https://github.com/NASA-AMMOS) | [DECISION](https://github.com/NASA-AMMOS/DECISION) | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ |
-| [NASA-AMMOS](https://github.com/NASA-AMMOS) | [seq-json-schema](https://github.com/NASA-AMMOS/seq-json-schema) | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ |
+| [NASA-AMMOS](https://github.com/NASA-AMMOS) | [seq-json-schema](https://github.com/NASA-AMMOS/seq-json-schema) | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ |
 | [NASA-AMMOS](https://github.com/NASA-AMMOS) | [DataDrive-CommandLine](https://github.com/NASA-AMMOS/DataDrive-CommandLine) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
   
 **NOTE** that the following repositories restrict branching, forking and proposing pull requests, rendering it impossible to propose documentation updates:  
