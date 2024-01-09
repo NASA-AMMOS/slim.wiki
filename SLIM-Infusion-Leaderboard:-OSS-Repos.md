@@ -79,7 +79,7 @@
 * NASA-AMMOS/mms-aerie -- FORKING DISABLED
   
 **OTHER DETAILS:**  
-* The presence of sections here is based on forks that have been PR-ed to the main repo. If the PR isn't accepted, then the files won't display in the actual repo. See [forks at **jpl-jengelke** on the `slim_infusion` branches](https://github.com/jpl-jengelke?tab=repositories&q=&type=&language=&sort=name) for more detail https://github.com/jpl-jengelke?tab=repositories&q=&type=&language=&sort=name
+* The presence of sections here is based on forks that have been PR-ed to the main repo. If the PR isn't accepted, then the files won't display in the actual repo. See [forks at **jpl-jengelke** on the `slim_infusion` branches](https://github.com/jpl-jengelke?tab=repositories&q=&type=&language=&sort=name) for more detail.  
 * The **README check** does **not** represent whether a substantive README exists. Rather, it checks whether the README links to other documentation.  
 * **DataDrive-CommandLine** is a new OSS repo and currently undergoing infusion.  
 * **SLIM** fails the feature request check because the conceptually same template is named differently.  
