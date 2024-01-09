@@ -1,4 +1,4 @@
-## Updated 2024-01-09 14:39:00
+## Updated 2024-01-09 14:39:00  
 
 | Project | Repository | [Issue Templates](https://nasa-ammos.github.io/slim/docs/guides/governance/contributions/issue-templates/) | [PR Templates](https://nasa-ammos.github.io/slim/docs/guides/governance/contributions/change-request-templates/) | [Code of Conduct](https://nasa-ammos.github.io/slim/docs/guides/governance/contributions/code-of-conduct/) | [Contributing Guide](https://nasa-ammos.github.io/slim/docs/guides/governance/contributions/contributing-guide/) | LICENSE | [README](https://nasa-ammos.github.io/slim/docs/guides/documentation/readme/) | [Change Log](https://nasa-ammos.github.io/slim/docs/guides/documentation/change-log/) | Link to Docs in README |
 |---|---|---|---|---|---|---|---|---|---|
@@ -79,7 +79,7 @@
 * NASA-AMMOS/mms-aerie -- FORKING DISABLED
   
 **OTHER DETAILS:**  
-The README check does *not* represent whether a substantive README exists. Rather, it checks whether the README links to docs.
-**DataDrive-CommandLine** is a new OSS repo and currently undergoing infusion.
-**SLIM** fails the feature request check because the conceptually same template is named differently.
-Several repos do not present licenses.
+The README check does *not* represent whether a substantive README exists. Rather, it checks whether the README links to docs.  
+**DataDrive-CommandLine** is a new OSS repo and currently undergoing infusion.  
+**SLIM** fails the feature request check because the conceptually same template is named differently.  
+Several repos do not present licenses.  
