@@ -79,7 +79,7 @@
 * NASA-AMMOS/mms-aerie -- FORKING DISABLED
   
 **OTHER DETAILS:**  
-The README check does *not* represent whether a substantive README exists. Rather, it checks whether the README links to docs.  
-**DataDrive-CommandLine** is a new OSS repo and currently undergoing infusion.  
-**SLIM** fails the feature request check because the conceptually same template is named differently.  
-Several repos do not present licenses.  
+* The README check does *not* represent whether a substantive README exists. Rather, it checks whether the README links to docs.  
+* **DataDrive-CommandLine** is a new OSS repo and currently undergoing infusion.  
+* **SLIM** fails the feature request check because the conceptually same template is named differently.  
+* Several repos do not present licenses. LICENSE infusion is on hold until https://github.com/NASA-AMMOS/slim/issues/135 is resolved.  
