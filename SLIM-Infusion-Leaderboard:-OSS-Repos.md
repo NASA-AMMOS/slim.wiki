@@ -15,8 +15,8 @@
 | [NASA-AMMOS](https://github.com/NASA-AMMOS) | [MMGIS](https://github.com/NASA-AMMOS/MMGIS) | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 | [NASA-AMMOS](https://github.com/NASA-AMMOS) | [MGViz](https://github.com/NASA-AMMOS/MGViz) | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 | [NASA-AMMOS](https://github.com/NASA-AMMOS) | [3DTilesRendererJS](https://github.com/NASA-AMMOS/3DTilesRendererJS) | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| [NASA-AMMOS](https://github.com/NASA-AMMOS) | [xait](https://github.com/NASA-AMMOS/xait) | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
-| [NASA-AMMOS](https://github.com/NASA-AMMOS) | [timecraftjs](https://github.com/NASA-AMMOS/timecraftjs) | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
+| [NASA-AMMOS](https://github.com/NASA-AMMOS) | [xait](https://github.com/NASA-AMMOS/xait) | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| [NASA-AMMOS](https://github.com/NASA-AMMOS) | [timecraftjs](https://github.com/NASA-AMMOS/timecraftjs) | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 | [NASA-AMMOS](https://github.com/NASA-AMMOS) | [quickstart-ammos-smallsat-toolkit](https://github.com/NASA-AMMOS/quickstart-ammos-smallsat-toolkit) | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
 | [NASA-AMMOS](https://github.com/NASA-AMMOS) | [multi-mission-utilities-DSN](https://github.com/NASA-AMMOS/multi-mission-utilities-DSN) | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
 | [NASA-AMMOS](https://github.com/NASA-AMMOS) | [common-workflow-service](https://github.com/NASA-AMMOS/common-workflow-service) | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
