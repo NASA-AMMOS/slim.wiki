@@ -1,0 +1,8 @@
+# April 25th, 2024
+## Notes
+- [Continuous Testing Pull Request](https://github.com/NASA-AMMOS/slim/pull/144) @yunks128
+  - Unity SDS use case: https://github.com/unity-sds/unity-sps/tree/develop/unity-test 
+  - OPERA SDS use case: https://github.com/nasa/opera-sds-pcm
+- [[New Website Feature]: Improved Standards Infusion Process: Self-Service Model and Better Docs](https://github.com/NASA-AMMOS/slim/issues/154) @riverma
+- [[New Process Improvement Need]: LocalStack starter kit](https://github.com/NASA-AMMOS/slim/issues/140) @ddalton-swe
+## Action Items
