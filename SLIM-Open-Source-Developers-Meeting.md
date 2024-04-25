@@ -16,4 +16,7 @@
   - **ACTION ITEM: @riverma will help identify infusion target projects for [Metrics guide](https://nasa-ammos.github.io/slim/docs/guides/software-lifecycle/metrics/)**
 - [[DRAFT] Guide on Code Security Scanning](https://github.com/NASA-AMMOS/slim/pull/148) @ingyhere
   - Some renaming / rebranding to more SCRUB-centric rather than CodeQL centric language
+  - Review and modify PR to ensure it conforms to contributing guidelines
+  - Examine how quickly/easily this can be made into PR
+  - Push back for re-review
 - Open Discussion
