@@ -9,3 +9,5 @@
 - [[DRAFT] Guide on Code Security Scanning](https://github.com/NASA-AMMOS/slim/pull/148) @ingyhere
 - Open Discussion
 ## Action Items
+@riverma:
+- Identify infusion target projects for [Metrics guide](https://nasa-ammos.github.io/slim/docs/guides/software-lifecycle/metrics/)
