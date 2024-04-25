@@ -7,4 +7,5 @@
   - Overview of a potential tool called "slim-cli": a way to apply SLIM best practices to your own repository more easily
 - [[New Process Improvement Need]: LocalStack starter kit](https://github.com/NASA-AMMOS/slim/issues/140) @ddalton-swe
 - [[DRAFT] Guide on Code Security Scanning](https://github.com/NASA-AMMOS/slim/pull/148) @ingyhere
+- Open Discussion
 ## Action Items
