@@ -1,8 +1,10 @@
 # May 1st, 2024
 ## Announcements
-- TBD
+- Rishi will present SLIM to NASA SMD Software conference
+- KS will present to Might Devs community on continuous testing best practices (Thursday, May 16, 11:00 am – 12:00 pm PT)
 
 ## Table Topics
 - OpenAI pilot activity
-  - New task to integrate ChatGPT-4 into infusion process:
+  - New task to integrate ChatGPT-4 into infusion process: https://github.com/NASA-AMMOS/slim/issues/154
   - New task to test ChatGPT-4 auto-code generation for continuous testing guide
+- SLIM has a weekly developer meeting and a bi-weekly steering committee meeting. Can we bridge the information gap between the two?
