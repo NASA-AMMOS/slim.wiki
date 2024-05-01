@@ -32,7 +32,6 @@
 - [[New Process Improvement Need]: LocalStack starter kit](https://github.com/NASA-AMMOS/slim/issues/140) @ddalton-swe
   - **ACTION ITEM: @riverma will help identify infusion target projects for [Metrics guide](https://nasa-ammos.github.io/slim/docs/guides/software-lifecycle/metrics/)**
     - _Unity SDS project. Chosen from existing [SLIM community members](https://nasa-ammos.github.io/slim/docs/about/#our-community-members)._
-- [[DRAFT] Guide on Code Security Scanning](https://github.com/NASA-AMMOS/slim/pull/148) @ingyhere
 - Open Discussion
 
 
