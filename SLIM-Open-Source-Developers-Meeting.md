@@ -20,3 +20,20 @@
   - Examine how quickly/easily this can be made into PR
   - Push back for re-review
 - Open Discussion
+
+# May 1st, 2024
+## Notes
+- [Continuous Testing Pull Request](https://github.com/NASA-AMMOS/slim/pull/144) @yunks128
+  - **ACTION ITEM: @riverma will help with infusing aspects of guide to OPERA SDS repository as a test**
+    - _Communication with OPERA team concluded. Progress has begun_
+- [[New Website Feature]: Improved Standards Infusion Process: Self-Service Model and Better Docs](https://github.com/NASA-AMMOS/slim/issues/154) @riverma
+  - Code template / draft committed to: https://github.com/nasa-ammos/slim-cli
+  - Successful test of OpenAI API invocation
+- [[New Process Improvement Need]: LocalStack starter kit](https://github.com/NASA-AMMOS/slim/issues/140) @ddalton-swe
+  - **ACTION ITEM: @riverma will help identify infusion target projects for [Metrics guide](https://nasa-ammos.github.io/slim/docs/guides/software-lifecycle/metrics/)**
+    - _Unity SDS project. Chosen from existing [SLIM community members](https://nasa-ammos.github.io/slim/docs/about/#our-community-members)._
+- [[DRAFT] Guide on Code Security Scanning](https://github.com/NASA-AMMOS/slim/pull/148) @ingyhere
+- Open Discussion
+
+
+
