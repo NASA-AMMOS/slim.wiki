@@ -18,6 +18,7 @@
       - Use containerization to reduce the complexity of a large single deployment
       - Use _existing_ tooling that helps with CD
       - Offer rigor or comprehensive architecture that's consistent and well-tested
+      - i.e. starter kits
 - OpenAI pilot activity
   - New task to integrate ChatGPT-4 into infusion process: https://github.com/NASA-AMMOS/slim/issues/154
   - New task to test ChatGPT-4 auto-code generation for continuous testing guide. See [this part](https://yunks128.github.io/slim/docs/guides/software-lifecycle/continuous-testing/#2-write-your-tests) of the continuous testing guide.
