@@ -8,8 +8,16 @@
   - Context: SLIM has a goal to advise on best practices for CD - we're brainstorming what we should do to help with that goal
   - Questions: 
     - What is the problem with existing project deployments?
+      - (time): "big" deliveries that take a long time to make and push out
+      - (people): lot of people involved, hand-offs between delivery artifacts - can lead to mistakes 
+      - (security policies): permissions that make CD difficult to enact 
     - What is "continuous deployment"?
+      - Difference between "deployment" and "delivery": pushing to artifact repositories vs then pushing to production. 
     - What is our vision?
+      - Have ready-to-deliver artifacts that can be chosen when teams would like to deliver
+      - Use containerization to reduce the complexity of a large single deployment
+      - Use _existing_ tooling that helps with CD
+      - Offer rigor or comprehensive architecture that's consistent and well-tested
 - OpenAI pilot activity
   - New task to integrate ChatGPT-4 into infusion process: https://github.com/NASA-AMMOS/slim/issues/154
   - New task to test ChatGPT-4 auto-code generation for continuous testing guide. See [this part](https://yunks128.github.io/slim/docs/guides/software-lifecycle/continuous-testing/#2-write-your-tests) of the continuous testing guide.
