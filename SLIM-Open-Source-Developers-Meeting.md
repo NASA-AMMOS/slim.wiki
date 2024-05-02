@@ -27,10 +27,15 @@
 - KS will present to Might Devs community on continuous testing best practices (Thursday, May 16, 11:00 am – 12:00 pm PT)
 ## Issue Ticket / PR Discussions
 - [[DRAFT] Guide on Code Security Scanning](https://github.com/NASA-AMMOS/slim/pull/148) @ingyhere
-  
+  - The PR is no longer in draft status, open for reviews. 
+  - Question came up: should we store the GitHub workflow file as a separate file or inline in the guide?
+    - @riverma suggests _both_ if possible. Store as a downloadable file (helps infusion work) and perhaps use a Docusaurus plugin to preview the file in the guide itself. Not suggesting to duplicate the contents though, as that conflicts with DRY principles. 
+  - Discussed need to coordinate with @lylebarner and @lewismc on whether we should combine efforts for static / security scanning across tickets
+    - **ACTION ITEM: @riverma set up brainstorm chat with @ingyhere, @lylebarner and @lewismc**
 - [Continuous Testing Pull Request](https://github.com/NASA-AMMOS/slim/pull/144) @yunks128
   - **ACTION ITEM FROM 4/25: @riverma will help with infusing aspects of guide to OPERA SDS repository as a test**
     - _Communication with OPERA team concluded. Progress has begun_
+  
 - [[New Website Feature]: Improved Standards Infusion Process: Self-Service Model and Better Docs](https://github.com/NASA-AMMOS/slim/issues/154) @riverma
   - Code template / draft committed to: https://github.com/nasa-ammos/slim-cli
   - Successful test of OpenAI API invocation
