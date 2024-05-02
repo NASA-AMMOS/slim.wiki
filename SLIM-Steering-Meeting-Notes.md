@@ -21,6 +21,13 @@
       - i.e. starter kits, reference architecture templates
 - OpenAI pilot activity
   - New task to integrate ChatGPT-4 into infusion process: https://github.com/NASA-AMMOS/slim/issues/154
+    - How well does this scale to diversity of SLIM templates?
   - New task to test ChatGPT-4 auto-code generation for continuous testing guide. See [this part](https://yunks128.github.io/slim/docs/guides/software-lifecycle/continuous-testing/#2-write-your-tests) of the continuous testing guide.
+  - Discussion:
+    - Suggestions on setting up AI tools for software developer use
 - AI and section 398 strategy 
+  - Skepticism on code quality?
+  - Filling out documentation / auto-complete while coding
+  - Skeleton code generation
+  - Is industry going to solve this for us?
 - SLIM has a weekly developer meeting and a bi-weekly steering committee meeting. Can we bridge the information gap between the two? Shall we meet monthly or keep bi-weekly?
