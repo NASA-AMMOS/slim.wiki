@@ -26,6 +26,8 @@
 - Rishi will present SLIM to NASA SMD Software conference
 - KS will present to Might Devs community on continuous testing best practices (Thursday, May 16, 11:00 am – 12:00 pm PT)
 ## Issue Ticket / PR Discussions
+- [[DRAFT] Guide on Code Security Scanning](https://github.com/NASA-AMMOS/slim/pull/148) @ingyhere
+  
 - [Continuous Testing Pull Request](https://github.com/NASA-AMMOS/slim/pull/144) @yunks128
   - **ACTION ITEM FROM 4/25: @riverma will help with infusing aspects of guide to OPERA SDS repository as a test**
     - _Communication with OPERA team concluded. Progress has begun_
