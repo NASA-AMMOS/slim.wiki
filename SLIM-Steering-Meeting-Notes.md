@@ -4,6 +4,12 @@
 - KS will present to Might Devs community on continuous testing best practices (Thursday, May 16, 11:00 am – 12:00 pm PT)
 
 ## Table Topics
+- Continuous Deployment discussion
+  - Context: 
+  - Questions: 
+    - What is the problem with existing project deployments?
+    - What is "continuous deployment"?
+    - What
 - OpenAI pilot activity
   - New task to integrate ChatGPT-4 into infusion process: https://github.com/NASA-AMMOS/slim/issues/154
   - New task to test ChatGPT-4 auto-code generation for continuous testing guide. See [this part](https://yunks128.github.io/slim/docs/guides/software-lifecycle/continuous-testing/#2-write-your-tests) of the continuous testing guide.
