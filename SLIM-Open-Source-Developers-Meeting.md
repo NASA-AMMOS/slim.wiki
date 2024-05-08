@@ -44,5 +44,17 @@
     - _Unity SDS project. Chosen from existing [SLIM community members](https://nasa-ammos.github.io/slim/docs/about/#our-community-members)._
 ## Other Topics
 
+# May 9th, 2024
+## Announcements
+- KS will present to Might Devs community on continuous testing best practices (Thursday, May 16, 11:00 am – 12:00 pm PT)
+## Issue Ticket / PR Discussions
+- [Continuous Testing Pull Request](https://github.com/NASA-AMMOS/slim/pull/144) @yunks128
+- [New guide on container security best practices](https://github.com/NASA-AMMOS/slim/pull/156) @riverma
+- [[New Process Improvement Need]: LocalStack starter kit](https://github.com/NASA-AMMOS/slim/issues/140) @ddalton-swe
+- ...
+## Other Topics
+- **ACTION ITEM: @riverma set up brainstorm chat with @ingyhere, @lylebarner and @lewismc**
+- **ACTION ITEM FROM 4/25: @ddalton - work with @riverma to run through [Metrics guide](https://nasa-ammos.github.io/slim/docs/guides/software-lifecycle/metrics/) for a sample project. Let's start with SLIM and publish the report to the website?**
+- ...
 
 
