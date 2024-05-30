@@ -31,3 +31,24 @@
   - Skeleton code generation
   - Is industry going to solve this for us?
 - SLIM has a weekly developer meeting and a bi-weekly steering committee meeting. Can we bridge the information gap between the two? Shall we meet monthly or keep bi-weekly?
+
+
+# May 29th, 2024
+## Announcements
+- SLIM will make a v1.5.0 release in early June to publish the Continuous Testing guide
+- SLIM spoke with the NRSG community, and at least one follow-up with a project scheduled
+
+## Table Topics
+- Continuous Deployment discussion
+  - Ticket created: [DevOps Integration Process Improvement Guide](https://github.com/NASA-AMMOS/slim/issues/157) 
+  - Discussion questions:
+    - Idea of the above ticket is to have a top-level guide on "DevOps" that links to individual guides for CI, CD, CT. Is this hierarchy and organization appropriate?
+    - Which tangible features within the ticket are "must haves" for CD?
+- Community Members
+  - See: https://nasa-ammos.github.io/slim/docs/about/#our-community-members
+  - Would be ideal to have more steering committee members associated with specific projects that infuse SLIM. Any suggestions?
+- Best practice guide for project websites
+  - Ticket: https://github.com/NASA-AMMOS/slim/issues/159
+  - Discussion questions:
+    - What are must haves for a given project website we should include in the template?
+    - Deployment mechanism: deploy a working docusaurus build or fork the docusaurus repo?
