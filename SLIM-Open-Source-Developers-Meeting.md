@@ -58,7 +58,7 @@
 - ...
 
 
-# June 25th, 2024
+# June 26th, 2024
 ## Announcements
 - 
 ## Issue Ticket / PR Discussions
