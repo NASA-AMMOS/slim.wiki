@@ -59,11 +59,11 @@
 
 
 # June 26th, 2024
-## Announcements
-- 
 ## Issue Ticket / PR Discussions
 - [Continuous Testing Pull Request](https://github.com/NASA-AMMOS/slim/pull/144) @yunks128
 - [[New Website Feature]: Improved Standards Infusion Process: Self-Service Model and Better Docs](https://github.com/NASA-AMMOS/slim/issues/154) @riverma @yunks128
+- Software Bill of Materials @lylebarner
+- PR? @jpl-jengelke 
 ## Other Topics
 - 
 
