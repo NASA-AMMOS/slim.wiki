@@ -63,6 +63,8 @@
 - [Continuous Testing Pull Request](https://github.com/NASA-AMMOS/slim/pull/144) @yunks128
 - [[New Website Feature]: Improved Standards Infusion Process: Self-Service Model and Better Docs](https://github.com/NASA-AMMOS/slim/issues/154) @riverma @yunks128
 - PR? @jpl-jengelke 
+- [New guide on container security best practices - comment](https://github.com/NASA-AMMOS/slim/pull/156#issuecomment-2190102057) @riverma
+  - Suggestion to recommend `grype` as an OCI complaint tool for Docker, Podman, others, including file-system directories
 ## Other Topics
 - Software Bill of Materials @lylebarner
 
