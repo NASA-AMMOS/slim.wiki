@@ -61,8 +61,8 @@
 # June 26th, 2024
 ## Issue Ticket / PR Discussions
 - [Continuous Testing Pull Request](https://github.com/NASA-AMMOS/slim/pull/144) @yunks128
-  - @yunk128 to fix build error
-  - @riverma to review and merge + publish release once fixed!
+  - **ACTION ITEM:** @yunk128 to fix build error
+  - **ACTION ITEM:** @riverma to review and merge + publish release once fixed!
 - [[New Website Feature]: Improved Standards Infusion Process: Self-Service Model and Better Docs](https://github.com/NASA-AMMOS/slim/issues/154) @riverma @yunks128
   - Feedback: 
     - @jpl-engelke: GitHub CLI is a tool to reuse making PRs more automatically
@@ -75,12 +75,14 @@
   - @lylebarner: 
     - grype has been evaluated by his team, it is easy and effective. Utilizes package definition files. 
     - grype only has access to free databases, not proprietary databases. Has difficulty reviewing forked dependencies.
-    - Difference between dependabot and grype is more like a venn diagram, rather than dependabot being much more capable
+    - Difference between Dependabot and grype is more like a Venn diagram, rather than Dependabot being much more capable
+  - **ACTION ITEM:** Add @lylebarner as reviewer for this ticket
 ## Other Topics
-- Software Bill of Materials @lylebarner
+- Software Bill of Materials (SBOM) @lylebarner
   - Use of SBOMs:
     - Vulnerability assessment
     - License compatibility
     - Security reviews
+  - Future of SBOMs: there will come a day where SBOMs will be required by all projects (gov't mandate) 
 
 
