@@ -61,11 +61,26 @@
 # June 26th, 2024
 ## Issue Ticket / PR Discussions
 - [Continuous Testing Pull Request](https://github.com/NASA-AMMOS/slim/pull/144) @yunks128
+  - @yunk128 to fix build error
+  - @riverma to review and merge + publish release once fixed!
 - [[New Website Feature]: Improved Standards Infusion Process: Self-Service Model and Better Docs](https://github.com/NASA-AMMOS/slim/issues/154) @riverma @yunks128
-- PR? @jpl-jengelke 
+  - Feedback: 
+    - @jpl-engelke: GitHub CLI is a tool to reuse making PRs more automatically
+    - @hookhua: consider the distribution of GitHub / GitLab to make your decision
+- [Guide on Code Security Scanning](https://github.com/NASA-AMMOS/slim/pull/148) @jpl-jengelke 
+  - Working on making advice better on auto versus manual builds
+  - Thinking of ways to make the guide work with languages other than Python, like C++
 - [New guide on container security best practices - comment](https://github.com/NASA-AMMOS/slim/pull/156#issuecomment-2190102057) @riverma
   - Suggestion to recommend `grype` as an OCI complaint tool for Docker, Podman, others, including file-system directories
+  - @lylebarner: 
+    - grype has been evaluated by his team, it is easy and effective. Utilizes package definition files. 
+    - grype only has access to free databases, not proprietary databases. Has difficulty reviewing forked dependencies.
+    - Difference between dependabot and grype is more like a venn diagram, rather than dependabot being much more capable
 ## Other Topics
 - Software Bill of Materials @lylebarner
+  - Use of SBOMs:
+    - Vulnerability assessment
+    - License compatibility
+    - Security reviews
 
 
