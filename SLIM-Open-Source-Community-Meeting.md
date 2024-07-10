@@ -4,6 +4,8 @@
   - 🔔 New meeting series merging previously separated steering committee and developer meetings. Poll for new time among currently community members to be sent out.
   - 🔔 New [Continuous Testing](https://nasa-ammos.github.io/slim/docs/guides/software-lifecycle/continuous-testing/) guide on SLIM! (thank you @yunks128) 
   - 🔔 New SLIM community members: PDS-EN
+  - 🔌 Infusion updates
+    - OPERA SDS successfully trialed [Secrets Detection](https://nasa-ammos.github.io/slim/docs/guides/software-lifecycle/security/secrets-detection/) guide. Working on infusing automation recommendations.  
   - 🅿️ Recently updated [pull requests](https://github.com/NASA-AMMOS/slim/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc)
   - ℹ️ Recently updated [issues](https://github.com/NASA-AMMOS/slim/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)
 - 15m [SLIM-CLI](https://github.com/nasa-ammos/slim-cli) @riverma @yunks128
