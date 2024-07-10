@@ -1,0 +1,16 @@
+# July 10th, 2024
+## Agenda
+- 10m News & Activity
+  - 🔔 New meeting series merging previously separated steering committee and developer meetings. Poll for new time among currently community members to be sent out.
+  - 🔔 New [Continuous Testing](https://nasa-ammos.github.io/slim/docs/guides/software-lifecycle/continuous-testing/) guide on SLIM! (thank you @yunks128) 
+  - 🔔 New SLIM community members: PDS-EN
+  - 🅿️ Recently updated [pull requests](https://github.com/NASA-AMMOS/slim/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc)
+  - ℹ️ Recently updated [issues](https://github.com/NASA-AMMOS/slim/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)
+- 15m [SLIM-CLI](https://github.com/nasa-ammos/slim-cli) @riverma @yunks128
+  - @riverma overview of [ticket](https://github.com/NASA-AMMOS/slim/issues/154) and [latest plan](https://github.com/NASA-AMMOS/slim/issues/154#issuecomment-2200831496)
+  - @yunks128 TBD
+- 10m [Container Security](https://github.com/NASA-AMMOS/slim/pull/156)
+  - @riverma OPERA SDS, PDS-EN currently trialing this PR - others welcome!
+  - Possible talk on this upcoming
+- 10m [DevOps Best Practice Guide](https://github.com/NASA-AMMOS/slim/issues/157) @riverma
+  - With the departure of @ddalton, @riverma to pick up tab temporarily and seek contributions from sagar j. and community
