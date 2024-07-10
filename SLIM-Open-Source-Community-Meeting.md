@@ -8,7 +8,7 @@
   - ℹ️ Recently updated [issues](https://github.com/NASA-AMMOS/slim/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)
 - 15m [SLIM-CLI](https://github.com/nasa-ammos/slim-cli) @riverma @yunks128
   - @riverma overview of [ticket](https://github.com/NASA-AMMOS/slim/issues/154) and [latest plan](https://github.com/NASA-AMMOS/slim/issues/154#issuecomment-2200831496)
-  - @yunks128 TBD
+  - @yunks128 first draft of the [use_ai](https://github.com/NASA-AMMOS/slim-cli/commit/6b9164d4a6eefcd63fe8b4ec9e2e050df1f3f7f6) function 
 - 10m [Container Security](https://github.com/NASA-AMMOS/slim/pull/156)
   - @riverma OPERA SDS, PDS-EN currently trialing this PR - others welcome!
   - Possible talk on this upcoming
