@@ -6,6 +6,7 @@
   - 🔔 New SLIM community members: PDS-EN
   - 🔌 Infusion updates
     - OPERA SDS successfully trialed [Secrets Detection](https://nasa-ammos.github.io/slim/docs/guides/software-lifecycle/security/secrets-detection/) guide. Working on infusing automation recommendations.  
+    - HySDS currently trialing [Contributing Guide](https://nasa-ammos.github.io/slim/docs/guides/governance/contributions/contributing-guide/) in [this ticket](https://hysds-core.atlassian.net/browse/HC-528)
   - 🅿️ Recently updated [pull requests](https://github.com/NASA-AMMOS/slim/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc)
   - ℹ️ Recently updated [issues](https://github.com/NASA-AMMOS/slim/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)
 - 20m [SLIM-CLI](https://github.com/nasa-ammos/slim-cli) @riverma @yunks128
