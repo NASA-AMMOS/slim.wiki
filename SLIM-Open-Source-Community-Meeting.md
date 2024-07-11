@@ -12,8 +12,10 @@
 - 20m [SLIM-CLI](https://github.com/nasa-ammos/slim-cli) @riverma @yunks128
   - @riverma overview of [ticket](https://github.com/NASA-AMMOS/slim/issues/154) and [latest plan](https://github.com/NASA-AMMOS/slim/issues/154#issuecomment-2200831496)
   - @yunks128 first draft of the [use_ai](https://github.com/NASA-AMMOS/slim-cli/commit/6b9164d4a6eefcd63fe8b4ec9e2e050df1f3f7f6) function 
+  - Interested beta testers?
 - 10m [Container Security](https://github.com/NASA-AMMOS/slim/pull/156)
-  - @riverma OPERA SDS, PDS-EN currently trialing this PR - others welcome!
+  - @riverma OPERA SDS, PDS-EN currently trialing this PR - others?
   - Possible talk on this upcoming
 - 10m [DevOps Best Practice Guide](https://github.com/NASA-AMMOS/slim/issues/157) @riverma
-  - With the departure of @ddalton, @riverma to pick up tab temporarily and seek contributions from sagar j. and community
+  - With the departure of @ddalton, @riverma to pick up tab temporarily and seek contributions from sagar j. and community. 
+  - Projects that are doing DevOps / continuous automation well - interested in collaborating on this?
