@@ -10,7 +10,7 @@
       - @Sean: Discord, RSS, WebHooks, etc. are other options
       - @Hook: moving comms to an open source setting early is a better idea to reduce friction
     - unity-sds (Galen)
-    - group (Galen)
+    - group (Galen, Adrian)
     - mighty-devs (Paul)
     - hysds-community (Hook)
   - 🔔 New SLIM community members: PDS-EN
