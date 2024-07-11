@@ -38,7 +38,7 @@
 # July 18th, 2024
 ## Agenda
 - 10m News & Activity
-- Topic: Contractual / Requirements-Based SLIM Infusion
+- 20m Topic: Contractual / Requirements-Based SLIM Infusion
   - @Hook and @Galen mentioned how SLIM's "best practices" may not be infused as much if projects are not required to. Discuss the options, pros, costs of requirements based infusion. 
 - 10m [Container Security](https://github.com/NASA-AMMOS/slim/pull/156)
   - @riverma OPERA SDS, PDS-EN currently trialing this PR - others?
