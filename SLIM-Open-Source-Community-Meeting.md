@@ -3,6 +3,16 @@
 - 10m News & Activity
   - 🔔 New meeting series merging previously separated steering committee and developer meetings. Poll for new time among currently community members to be sent out.
   - 🔔 New [Continuous Testing](https://nasa-ammos.github.io/slim/docs/guides/software-lifecycle/continuous-testing/) guide on SLIM! (thank you @yunks128). See new v1.5 [Release Notes](https://github.com/NASA-AMMOS/slim/releases/tag/v1.5.0) (volunteers to help disseminate?)
+    - Notes:
+      - @Stirling: shall we automate this? 
+      - @Stirling: Slack workspace for SLIM
+      - @Hook: having a mailing list allows for non-JPLers to receive updates (+1'd)
+      - @Sean: Discord, RSS, WebHooks, etc. are other options
+      - @Hook: moving comms to an open source setting early is a better idea to reduce friction
+    - unity-sds (Galen)
+    - group (Galen)
+    - mighty-devs (Paul)
+    - hysds-community (Hook)
   - 🔔 New SLIM community members: PDS-EN
   - 🔌 Infusion updates we're aware of
     - Unity SDS (SPS) trialing [Continuous Testing Guide](https://nasa-ammos.github.io/slim/docs/guides/software-lifecycle/continuous-testing/) in this [PR](https://github.com/unity-sds/unity-sps/pull/94)
