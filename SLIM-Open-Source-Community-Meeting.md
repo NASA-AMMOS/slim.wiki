@@ -9,7 +9,7 @@
       - @Hook: having a mailing list allows for non-JPLers to receive updates (+1'd)
       - @Sean: Discord, RSS, WebHooks, etc. are other options
       - @Hook: moving comms to an open source setting early is a better idea to reduce friction
-    - Notes:  
+    - Action Items:  
       - Volunteers for future sharing of SLIM releases
         - unity-sds (Galen)
         - group (Galen, Adrian)
@@ -19,8 +19,8 @@
   - 🔌 Infusion updates we're aware of
     - Unity SDS (SPS) trialing [Continuous Testing Guide](https://nasa-ammos.github.io/slim/docs/guides/software-lifecycle/continuous-testing/) in this [PR](https://github.com/unity-sds/unity-sps/pull/94)
       - Action Items:
-        - Coordinate with @Galen on this PR
-        - Include a topic for next week for infusion via contractual / requirements
+        - @riverma to coordinate with @Galen on this PR
+        - @riverma to include a topic for next week for infusion via contractual / requirements
     - OPERA SDS successfully trialed [Secrets Detection](https://nasa-ammos.github.io/slim/docs/guides/software-lifecycle/security/secrets-detection/) guide. Working on infusing automation recommendations.  
     - HySDS currently trialing [Contributing Guide](https://nasa-ammos.github.io/slim/docs/guides/governance/contributions/contributing-guide/) in [this ticket](https://hysds-core.atlassian.net/browse/HC-528)
   - 🅿️ Recently updated [pull requests](https://github.com/NASA-AMMOS/slim/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc)
@@ -30,9 +30,10 @@
   - ℹ️ Recently updated [issues](https://github.com/NASA-AMMOS/slim/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)
 - 20m [SLIM-CLI](https://github.com/nasa-ammos/slim-cli) @riverma @yunks128
   - @riverma overview of [ticket](https://github.com/NASA-AMMOS/slim/issues/154) and [latest plan](https://github.com/NASA-AMMOS/slim/issues/154#issuecomment-2200831496)
-    - @Galen @Adrian: perhaps we should rebrand the "--use-ai" to language that indicates it "just works"
   - @yunks128 first draft of the [use_ai](https://github.com/NASA-AMMOS/slim-cli/commit/6b9164d4a6eefcd63fe8b4ec9e2e050df1f3f7f6) function 
   - Interested beta testers?
+    - Discussion:
+      - @Galen @Adrian: perhaps we should rebrand the "--use-ai" to language that indicates it "just works"
 
 # July 18th, 2024
 ## Agenda
