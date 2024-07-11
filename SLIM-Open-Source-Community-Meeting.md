@@ -1,4 +1,4 @@
-# July 10th, 2024
+# July 11th, 2024
 ## Agenda
 - 10m News & Activity
   - 🔔 New meeting series merging previously separated steering committee and developer meetings. Poll for new time among currently community members to be sent out.
