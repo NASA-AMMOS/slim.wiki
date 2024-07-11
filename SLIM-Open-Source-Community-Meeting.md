@@ -32,13 +32,13 @@
   - @riverma overview of [ticket](https://github.com/NASA-AMMOS/slim/issues/154) and [latest plan](https://github.com/NASA-AMMOS/slim/issues/154#issuecomment-2200831496)
   - @yunks128 first draft of the [use_ai](https://github.com/NASA-AMMOS/slim-cli/commit/6b9164d4a6eefcd63fe8b4ec9e2e050df1f3f7f6) function 
   - Interested beta testers?
-    - Discussion:
-      - @Galen @Adrian: perhaps we should rebrand the "--use-ai" to language that indicates it "just works"
+  - Discussion:
+    - @Galen @Adrian: perhaps we should rebrand the "--use-ai" to language that indicates it "just works"
 
 # July 18th, 2024
 ## Agenda
 - 10m News & Activity
-- Discussion Topic: Contractual / Requirements-Based SLIM Infusion
+- Topic: Contractual / Requirements-Based SLIM Infusion
   - @Hook and @Galen mentioned how SLIM's "best practices" may not be infused as much if projects are not required to. Discuss the options, pros, costs of requirements based infusion. 
 - 10m [Container Security](https://github.com/NASA-AMMOS/slim/pull/156)
   - @riverma OPERA SDS, PDS-EN currently trialing this PR - others?
