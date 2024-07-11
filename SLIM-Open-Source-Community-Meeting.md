@@ -2,9 +2,10 @@
 ## Agenda
 - 10m News & Activity
   - 🔔 New meeting series merging previously separated steering committee and developer meetings. Poll for new time among currently community members to be sent out.
-  - 🔔 New [Continuous Testing](https://nasa-ammos.github.io/slim/docs/guides/software-lifecycle/continuous-testing/) guide on SLIM! (thank you @yunks128) 
+  - 🔔 New [Continuous Testing](https://nasa-ammos.github.io/slim/docs/guides/software-lifecycle/continuous-testing/) guide on SLIM! (thank you @yunks128). See new v1.5 [Release Notes](https://github.com/NASA-AMMOS/slim/releases/tag/v1.5.0) (volunteers to help disseminate?)
   - 🔔 New SLIM community members: PDS-EN
   - 🔌 Infusion updates we're aware of
+    - Unity SDS (SPS) trialing [Continuous Testing Guide](https://nasa-ammos.github.io/slim/docs/guides/software-lifecycle/continuous-testing/) in this [PR](https://github.com/unity-sds/unity-sps/pull/94)
     - OPERA SDS successfully trialed [Secrets Detection](https://nasa-ammos.github.io/slim/docs/guides/software-lifecycle/security/secrets-detection/) guide. Working on infusing automation recommendations.  
     - HySDS currently trialing [Contributing Guide](https://nasa-ammos.github.io/slim/docs/guides/governance/contributions/contributing-guide/) in [this ticket](https://hysds-core.atlassian.net/browse/HC-528)
   - 🅿️ Recently updated [pull requests](https://github.com/NASA-AMMOS/slim/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc)
