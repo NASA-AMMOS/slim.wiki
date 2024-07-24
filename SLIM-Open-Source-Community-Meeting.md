@@ -42,10 +42,14 @@
   - 🔔 NASA GenAI Workshop
   - 🔔 @riverma fall plans
 - 20m Topic: Contractual / Requirements-Based SLIM Infusion
-  - @Hook and @Galen mentioned how SLIM's "best practices" may not be infused as much if projects are not required to. Discuss the options, pros, costs of requirements based infusion. 
-- 10m [Container Security](https://github.com/NASA-AMMOS/slim/pull/156)
+  - Demo (@riverma): latest leaderboard reports. https://github.com/nasa-ammos/slim-leaderboard
+  - @Hook and @Galen mentioned how SLIM's "best practices" may not be infused as much if projects are not required to. Discuss the options, pros, costs of requirements based infusion.
+- 15m Topic: SLIM-CLI
+  - @riverma: Hackathon outcome and next steps 
+  - @yunks128: AI features and progress
+- 5m [Container Security](https://github.com/NASA-AMMOS/slim/pull/156)
   - @riverma OPERA SDS, PDS-EN currently trialing this PR - others?
   - Possible talk on this upcoming
-- 10m [DevOps Best Practice Guide](https://github.com/NASA-AMMOS/slim/issues/157) @riverma
+- 5m [DevOps Best Practice Guide](https://github.com/NASA-AMMOS/slim/issues/157) @riverma
   - With the departure of @ddalton, @riverma to pick up tab temporarily and seek contributions from sagar j. and community. 
   - Projects that are doing DevOps / continuous automation well - interested in collaborating on this?
