@@ -35,9 +35,12 @@
   - Discussion:
     - @Galen @Adrian: perhaps we should rebrand the "--use-ai" to language that indicates it "just works"
 
-# July 18th, 2024
+# July 23rd, 2024
 ## Agenda
 - 10m News & Activity
+  - 🔔 SpaceOps paper
+  - 🔔 NASA GenAI Workshop
+  - 🔔 @riverma fall plans
 - 20m Topic: Contractual / Requirements-Based SLIM Infusion
   - @Hook and @Galen mentioned how SLIM's "best practices" may not be infused as much if projects are not required to. Discuss the options, pros, costs of requirements based infusion. 
 - 10m [Container Security](https://github.com/NASA-AMMOS/slim/pull/156)
