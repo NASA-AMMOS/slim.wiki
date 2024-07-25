@@ -41,7 +41,12 @@
   - 🔔 SpaceOps paper
   - 🔔 NASA GenAI Workshop
   - 🔔 @riverma fall plans
-  - 🔔 Possible new community members (@jamesray): [Launchbox](https://github.com/nasa-jpl/launchbox) + others
+  - 🔔 Possible new community members 
+     - (@jamesray): [Launchbox](https://github.com/nasa-jpl/launchbox) + others
+     - SPHEREx science data system
+  - 🔌 Infusion updates we're aware of
+     - OPERA SDS container scanning 
+     - PDS EN and container scanning 
 - 20m Topic: Contractual / Requirements-Based SLIM Infusion
   - Demo (@riverma): latest leaderboard reports. https://github.com/nasa-ammos/slim-leaderboard
   - @Hook and @Galen mentioned how SLIM's "best practices" may not be infused as much if projects are not required to. Discuss the options, pros, costs of requirements based infusion.
