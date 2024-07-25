@@ -53,6 +53,12 @@
 - 20m Topic: Contractual / Requirements-Based SLIM Infusion
   - Demo (@riverma): latest leaderboard reports. https://github.com/nasa-ammos/slim-leaderboard
   - @Hook and @Galen mentioned how SLIM's "best practices" may not be infused as much if projects are not required to. Discuss the options, pros, costs of requirements based infusion.
+  - Discussion notes:
+     - It may be an up-hill battle
+     - Possibly software management plans (not explicitly calling out SLIM but calling out artifact needs)
+     - Idea for carrots: awards for passing SLIM checks well?
+     - Link to existing standards or req's within leaderboard 
+     - Example L4 or L5 reqs
 - 15m Topic: SLIM-CLI
   - @riverma: Hackathon outcome and next steps 
   - @yunks128: AI features and progress
