@@ -13,6 +13,8 @@ If you’d like to add topics (or sub-topics to existing , please feel free to e
 
 ## Join Information
 
+Occurs bi-weekly: Thursdays 11:05am - 12:00pm PST.
+
 Microsoft Teams meeting
 * Join on your computer, mobile app or room device [Click here to join the meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MzZhMTc4YjktYWM2My00MzM3LThlYzgtMTU3ZWNhZWFlMjA5%40thread.v2/0?context=%7b%22Tid%22%3a%22545921e0-10ef-4398-8713-9832ac563dad%22%2c%22Oid%22%3a%2259f91b7c-ccef-4b92-80ff-1227c1f8094a%22%7d)
   * Meeting ID: 253 543 716 670
