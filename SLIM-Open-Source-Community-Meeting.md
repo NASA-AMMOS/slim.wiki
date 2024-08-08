@@ -84,6 +84,8 @@
         - HySDS
         - F'Prime
      - Possible inroads with ICSE toolkit
+     - ExoPlanet: possible inroads of infusion
+     - SPHEREx: possible inroads of infusion
 - 20m Topic: SLIM-CLI demonstration (to be discussed at GenAI workshop)
   - Feedback on tool?
   - Demo: @riverma: gap identification using slim leaderboard scans
