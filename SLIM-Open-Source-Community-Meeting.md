@@ -68,3 +68,29 @@
 - 5m [DevOps Best Practice Guide](https://github.com/NASA-AMMOS/slim/issues/157) @riverma
   - With the departure of @ddalton, @riverma to pick up tab temporarily and seek contributions from sagar j. and community. 
   - Projects that are doing DevOps / continuous automation well - interested in collaborating on this?
+
+# August 8th, 2024
+## Agenda
+- 10m News & Activity
+  - 🔔 SpaceOps paper: abstract submitted: Rishi, KS, Paul
+  - 🔔 Reminder: NASA GenAI Workshop (Monday, August 19th): SLIM will present at 10:55am - 11:25am 
+  - 🔔 Reminder: @riverma fall plans
+  - 🔌 Infusion updates we're aware of
+     - OPERA SDS: grype (container scanning guide) infused, secrets detection guide infused, contributing guide currently under infusion
+     - Unity SDS: continuous testing (unity-sps), README guides (unity-cs) 
+     - Any other updates?
+        - IDS
+        - PDS-EN
+        - HySDS
+        - F'Prime
+     - Possible inroads with ICSE toolkit
+- 20m Topic: SLIM-CLI demonstration (to be discussed at GenAI workshop)
+  - Feedback on tool?
+  - Demo: @riverma: gap identification using slim leaderboard scans
+  - Demo: @riverma: slim-cli list, apply, apply-deploy
+  - Demo: @yunks128: slim-cli apply --use-ai
+- 10m Changelog guidance
+  - Discuss ticket: https://github.com/NASA-AMMOS/slim/issues/166
+- 5m Open Pull Requests:
+  - Reviewers needed! https://github.com/NASA-AMMOS/slim/pulls
+
