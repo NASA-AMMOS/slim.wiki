@@ -91,6 +91,11 @@
   - Demo: @riverma: gap identification using slim leaderboard scans
   - Demo: @riverma: slim-cli list, apply, apply-deploy
   - Demo: @yunks128: slim-cli apply --use-ai
+  - Feedback / discussion notes:
+    - Adrian: tool seems git-centric. Is it architected in an extensible way?
+    - Hook: should we team up with the institution to infuse best practices with many projects?
+    - Sean: can we put this on PyPI?
+    - John: GraphQL can be abstracted 
 - 10m Changelog guidance
   - Discuss ticket: https://github.com/NASA-AMMOS/slim/issues/166
 - 5m Open Pull Requests:
