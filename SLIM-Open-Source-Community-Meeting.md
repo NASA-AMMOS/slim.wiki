@@ -101,3 +101,25 @@
 - 5m Open Pull Requests:
   - Reviewers needed! https://github.com/NASA-AMMOS/slim/pulls
 
+# August 21st, 2024
+## Agenda
+- 10m News & Activity
+  - 🔔 Reminder: @riverma fall plans and @hookhua leadership
+  - NASA GenAI Workshop (Monday, August 19th): SLIM presented at 10:55am - 11:25am 
+  - ICSE toolkit discussions for SLIM infusion
+  - 🔌 Infusion updates we're aware of
+     - NISAR ADT: container scanning and secrets scanning SLIM best practices
+     - ROSA: README, and other repo essentials
+     - Any other updates?
+- 20m Topic: SLIM-CLI demonstration (to be discussed at GenAI workshop)
+  - Demo: @yunks128: slim-cli apply --use-ai
+  - Feedback / discussion notes:
+- 15m Planning board discussion for FY25
+  - See: https://github.com/orgs/NASA-AMMOS/projects/3/views/4
+  - Contributors and alignment needed!
+- 10m Changelog guidance
+  - Discuss ticket: https://github.com/NASA-AMMOS/slim/issues/166
+- 5m Open Pull Requests:
+  - Overview and discussion https://github.com/NASA-AMMOS/slim/pulls
+
+
