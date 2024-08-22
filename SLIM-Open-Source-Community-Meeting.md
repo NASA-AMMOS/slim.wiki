@@ -117,6 +117,8 @@
 - 20m Topic: SLIM-CLI demonstration (to be discussed at GenAI workshop)
   - Demo: @yunks128: slim-cli apply --use-ai
   - Feedback / discussion notes:
+    - Hook: This could be used to upgrade best practices with new versions
+    - Rishi: we should be smart about the context we send per best practice. For example, send GitHub API info instead of code repo information for Governance guide, etc.
 - 15m Planning board discussion for FY25
   - See: https://github.com/orgs/NASA-AMMOS/projects/3/views/4
   - Contributors and alignment needed!
