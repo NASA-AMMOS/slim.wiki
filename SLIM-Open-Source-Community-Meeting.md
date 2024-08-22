@@ -107,6 +107,8 @@
   - 🔔 Reminder: @riverma fall plans and @hookhua leadership
   - NASA GenAI Workshop (Monday, August 19th): SLIM presented at 10:55am - 11:25am 
   - ICSE toolkit discussions for SLIM infusion
+  - GitHub co-pilot license conversations ongoing
+    - Possible SLIM guide?
   - 🔌 Infusion updates we're aware of
      - NISAR ADT: container scanning and secrets scanning SLIM best practices
      - ROSA: README, and other repo essentials
