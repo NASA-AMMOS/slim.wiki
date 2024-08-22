@@ -111,6 +111,7 @@
      - NISAR ADT: container scanning and secrets scanning SLIM best practices
      - ROSA: README, and other repo essentials
      - Any other updates?
+     - Possible inroads with MAAP (@hookhua)
 - 20m Topic: SLIM-CLI demonstration (to be discussed at GenAI workshop)
   - Demo: @yunks128: slim-cli apply --use-ai
   - Feedback / discussion notes:
