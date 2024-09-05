@@ -132,19 +132,24 @@
 - 10m News & Activity
   - 🔔 Reminder: @riverma fall plans and @hookhua leadership
   - GitHub co-pilot license conversations ongoing
+    - Galen is working on developing a GenAI best practice
   - 🔌 Infusion updates we're aware of
      - OPERA: product website (PR: https://github.com/NASA-AMMOS/slim/pull/169) infused
      - Mission control systems integration, test & development group discussions for SLIM infusion (Gus Razo's group) 
+     - SPHEREx: Caltech project (Rishi will follow up and connect them with the SLIM team) 
      - Any other updates?
 - 15m Topic: SLIM-CLI updates
-  - Discuss infusion goals: IDS and Unity
+  - Discuss infusion goals: IDS and Unity (KS will follow up and infuse slim-cli by end of September)
   - Feedback / discussion notes:
+    - Paul suggested integrating complete information, including slim leaderboard and slim-cli.  
   - slim-cli improvement & bug fixes: Pypi package by @nutjob4life (`pip install slim-cli`), unit tests, forking/custom-remote support, prompt improvement by @riverma, best practice link fix, proper error message & exit when OpenAI/Azure key missing by @yunks128
   - current issues: https://github.com/NASA-AMMOS/slim-cli/issues
 - 15m Next SLIM release:
   - See draft notes by clicking "Generate release notes" here: https://github.com/NASA-AMMOS/slim/releases/new
   - Feedback / discussion notes:
+    - Automatically release with every PR
 - 10m Product & Docs Website 
   - Discuss PR: https://github.com/NASA-AMMOS/slim/pull/169
   - Feedback / discussion notes:
 - 10m Topic: FY25 Q1 plan - continuous delivery
+- SLIM casual lunch time after the community meeting 
