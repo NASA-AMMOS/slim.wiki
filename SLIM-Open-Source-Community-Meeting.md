@@ -1,3 +1,127 @@
+# September 5th, 2024
+## Agenda
+- 10m News & Activity
+  - 🔔 Reminder: @riverma fall plans and @hookhua leadership
+  - GitHub co-pilot license conversations ongoing
+    - Galen is working on developing a GenAI best practice
+  - 🔌 Infusion updates we're aware of
+     - OPERA: product website (PR: https://github.com/NASA-AMMOS/slim/pull/169) infused
+     - Mission control systems integration, test & development group discussions for SLIM infusion (Gus Razo's group) 
+     - SPHEREx: Caltech project (Rishi will follow up and connect them with the SLIM team) 
+     - Any other updates?
+- 15m Topic: SLIM-CLI updates
+  - Discuss infusion goals: IDS and Unity (KS will follow up and infuse slim-cli by end of September)
+  - Feedback / discussion notes:
+    - Paul suggested integrating complete information, including slim leaderboard and slim-cli.  
+  - slim-cli improvement & bug fixes: Pypi package by @nutjob4life (`pip install slim-cli`), unit tests, forking/custom-remote support, prompt improvement by @riverma, best practice link fix, proper error message & exit when OpenAI/Azure key missing by @yunks128
+  - current issues: https://github.com/NASA-AMMOS/slim-cli/issues
+- 15m Next SLIM release:
+  - See draft notes by clicking "Generate release notes" here: https://github.com/NASA-AMMOS/slim/releases/new
+  - Feedback / discussion notes:
+    - Automatically release with every PR
+- 10m Product & Docs Website 
+  - Discuss PR: https://github.com/NASA-AMMOS/slim/pull/169
+  - Feedback / discussion notes:
+- 10m Topic: FY25 Q1 plan - continuous delivery
+- SLIM casual lunch time after the community meeting 
+
+# August 21st, 2024
+## Agenda
+- 10m News & Activity
+  - 🔔 Reminder: @riverma fall plans and @hookhua leadership
+  - NASA GenAI Workshop (Monday, August 19th): SLIM presented at 10:55am - 11:25am 
+  - ICSE toolkit discussions for SLIM infusion
+  - GitHub co-pilot license conversations ongoing
+    - Possible SLIM guide?
+  - 🔌 Infusion updates we're aware of
+     - NISAR ADT: container scanning and secrets scanning SLIM best practices
+     - ROSA: README, and other repo essentials
+     - Any other updates?
+     - Possible inroads with MAAP (@hookhua)
+- 20m Topic: SLIM-CLI demonstration (to be discussed at GenAI workshop)
+  - Demo: @yunks128: slim-cli apply --use-ai
+  - Feedback / discussion notes:
+    - Hook: This could be used to upgrade best practices with new versions
+    - Rishi: we should be smart about the context we send per best practice. For example, send GitHub API info instead of code repo information for Governance guide, etc.
+- 15m Planning board discussion for FY25
+  - See: https://github.com/orgs/NASA-AMMOS/projects/3/views/4
+  - Contributors and alignment needed!
+- 10m Changelog guidance
+  - Discuss ticket: https://github.com/NASA-AMMOS/slim/issues/166
+- 5m Open Pull Requests:
+  - Overview and discussion https://github.com/NASA-AMMOS/slim/pulls
+
+
+# August 8th, 2024
+## Agenda
+- 10m News & Activity
+  - 🔔 SpaceOps paper: abstract submitted: Rishi, KS, Paul
+  - 🔔 Reminder: NASA GenAI Workshop (Monday, August 19th): SLIM will present at 10:55am - 11:25am 
+  - 🔔 Reminder: @riverma fall plans
+  - 🔌 Infusion updates we're aware of
+     - OPERA SDS: grype (container scanning guide) infused, secrets detection guide infused, contributing guide currently under infusion
+     - Unity SDS: continuous testing (unity-sps), README guides (unity-cs) 
+     - Any other updates?
+        - IDS
+        - PDS-EN
+        - HySDS
+        - F'Prime
+     - Possible inroads with ICSE toolkit
+     - ExoPlanet: possible inroads of infusion
+     - SPHEREx: possible inroads of infusion
+- 20m Topic: SLIM-CLI demonstration (to be discussed at GenAI workshop)
+  - Feedback on tool?
+  - Demo: @riverma: gap identification using slim leaderboard scans
+  - Demo: @riverma: slim-cli list, apply, apply-deploy
+  - Demo: @yunks128: slim-cli apply --use-ai
+  - Feedback / discussion notes:
+    - Adrian: tool seems git-centric. Is it architected in an extensible way?
+    - Hook: should we team up with the institution to infuse best practices with many projects?
+    - Sean: can we put this on PyPI?
+    - John: GraphQL can be abstracted 
+- 10m Changelog guidance
+  - Discuss ticket: https://github.com/NASA-AMMOS/slim/issues/166
+- 5m Open Pull Requests:
+  - Reviewers needed! https://github.com/NASA-AMMOS/slim/pulls
+
+
+# July 23rd, 2024
+## Agenda
+- 10m News & Activity
+  - 🔔 SpaceOps paper
+  - 🔔 NASA GenAI Workshop
+  - 🔔 @riverma fall plans
+  - 🔔 Possible new community members 
+     - (@jamesray): [Launchbox](https://github.com/nasa-jpl/launchbox) + others
+     - SPHEREx science data system
+  - 🔌 Infusion updates we're aware of
+     - OPERA SDS container scanning 
+     - PDS EN and container scanning 
+     - Possible inroads to 'Common Software & Solutions' team
+     - Possible inroads to flight electronics testing
+     - Possible contributions from CMU
+- 20m Topic: Contractual / Requirements-Based SLIM Infusion
+  - Demo (@riverma): latest leaderboard reports. https://github.com/nasa-ammos/slim-leaderboard
+  - @Hook and @Galen mentioned how SLIM's "best practices" may not be infused as much if projects are not required to. Discuss the options, pros, costs of requirements based infusion.
+  - Discussion notes:
+     - It may be an up-hill battle
+     - Possibly software management plans (not explicitly calling out SLIM but calling out artifact needs)
+     - Idea for carrots: awards for passing SLIM checks well?
+     - Link to existing standards or req's within leaderboard 
+     - Example L4 or L5 reqs
+- 15m Topic: SLIM-CLI
+  - @riverma: Hackathon outcome and next steps 
+  - @yunks128: AI features and progress
+- 5m [Container Security](https://github.com/NASA-AMMOS/slim/pull/156)
+  - @riverma OPERA SDS, PDS-EN currently trialing this PR - others?
+  - Possible talk on this upcoming
+- 5m [DevOps Best Practice Guide](https://github.com/NASA-AMMOS/slim/issues/157) @riverma
+  - With the departure of @ddalton, @riverma to pick up tab temporarily and seek contributions from sagar j. and community. 
+  - Projects that are doing DevOps / continuous automation well - interested in collaborating on this?
+
+
+
+
 # July 11th, 2024
 ## Agenda
 - 10m News & Activity
@@ -35,121 +159,3 @@
   - Discussion:
     - @Galen @Adrian: perhaps we should rebrand the "--use-ai" to language that indicates it "just works"
 
-# July 23rd, 2024
-## Agenda
-- 10m News & Activity
-  - 🔔 SpaceOps paper
-  - 🔔 NASA GenAI Workshop
-  - 🔔 @riverma fall plans
-  - 🔔 Possible new community members 
-     - (@jamesray): [Launchbox](https://github.com/nasa-jpl/launchbox) + others
-     - SPHEREx science data system
-  - 🔌 Infusion updates we're aware of
-     - OPERA SDS container scanning 
-     - PDS EN and container scanning 
-     - Possible inroads to 'Common Software & Solutions' team
-     - Possible inroads to flight electronics testing
-     - Possible contributions from CMU
-- 20m Topic: Contractual / Requirements-Based SLIM Infusion
-  - Demo (@riverma): latest leaderboard reports. https://github.com/nasa-ammos/slim-leaderboard
-  - @Hook and @Galen mentioned how SLIM's "best practices" may not be infused as much if projects are not required to. Discuss the options, pros, costs of requirements based infusion.
-  - Discussion notes:
-     - It may be an up-hill battle
-     - Possibly software management plans (not explicitly calling out SLIM but calling out artifact needs)
-     - Idea for carrots: awards for passing SLIM checks well?
-     - Link to existing standards or req's within leaderboard 
-     - Example L4 or L5 reqs
-- 15m Topic: SLIM-CLI
-  - @riverma: Hackathon outcome and next steps 
-  - @yunks128: AI features and progress
-- 5m [Container Security](https://github.com/NASA-AMMOS/slim/pull/156)
-  - @riverma OPERA SDS, PDS-EN currently trialing this PR - others?
-  - Possible talk on this upcoming
-- 5m [DevOps Best Practice Guide](https://github.com/NASA-AMMOS/slim/issues/157) @riverma
-  - With the departure of @ddalton, @riverma to pick up tab temporarily and seek contributions from sagar j. and community. 
-  - Projects that are doing DevOps / continuous automation well - interested in collaborating on this?
-
-# August 8th, 2024
-## Agenda
-- 10m News & Activity
-  - 🔔 SpaceOps paper: abstract submitted: Rishi, KS, Paul
-  - 🔔 Reminder: NASA GenAI Workshop (Monday, August 19th): SLIM will present at 10:55am - 11:25am 
-  - 🔔 Reminder: @riverma fall plans
-  - 🔌 Infusion updates we're aware of
-     - OPERA SDS: grype (container scanning guide) infused, secrets detection guide infused, contributing guide currently under infusion
-     - Unity SDS: continuous testing (unity-sps), README guides (unity-cs) 
-     - Any other updates?
-        - IDS
-        - PDS-EN
-        - HySDS
-        - F'Prime
-     - Possible inroads with ICSE toolkit
-     - ExoPlanet: possible inroads of infusion
-     - SPHEREx: possible inroads of infusion
-- 20m Topic: SLIM-CLI demonstration (to be discussed at GenAI workshop)
-  - Feedback on tool?
-  - Demo: @riverma: gap identification using slim leaderboard scans
-  - Demo: @riverma: slim-cli list, apply, apply-deploy
-  - Demo: @yunks128: slim-cli apply --use-ai
-  - Feedback / discussion notes:
-    - Adrian: tool seems git-centric. Is it architected in an extensible way?
-    - Hook: should we team up with the institution to infuse best practices with many projects?
-    - Sean: can we put this on PyPI?
-    - John: GraphQL can be abstracted 
-- 10m Changelog guidance
-  - Discuss ticket: https://github.com/NASA-AMMOS/slim/issues/166
-- 5m Open Pull Requests:
-  - Reviewers needed! https://github.com/NASA-AMMOS/slim/pulls
-
-# August 21st, 2024
-## Agenda
-- 10m News & Activity
-  - 🔔 Reminder: @riverma fall plans and @hookhua leadership
-  - NASA GenAI Workshop (Monday, August 19th): SLIM presented at 10:55am - 11:25am 
-  - ICSE toolkit discussions for SLIM infusion
-  - GitHub co-pilot license conversations ongoing
-    - Possible SLIM guide?
-  - 🔌 Infusion updates we're aware of
-     - NISAR ADT: container scanning and secrets scanning SLIM best practices
-     - ROSA: README, and other repo essentials
-     - Any other updates?
-     - Possible inroads with MAAP (@hookhua)
-- 20m Topic: SLIM-CLI demonstration (to be discussed at GenAI workshop)
-  - Demo: @yunks128: slim-cli apply --use-ai
-  - Feedback / discussion notes:
-    - Hook: This could be used to upgrade best practices with new versions
-    - Rishi: we should be smart about the context we send per best practice. For example, send GitHub API info instead of code repo information for Governance guide, etc.
-- 15m Planning board discussion for FY25
-  - See: https://github.com/orgs/NASA-AMMOS/projects/3/views/4
-  - Contributors and alignment needed!
-- 10m Changelog guidance
-  - Discuss ticket: https://github.com/NASA-AMMOS/slim/issues/166
-- 5m Open Pull Requests:
-  - Overview and discussion https://github.com/NASA-AMMOS/slim/pulls
-
-# September 5th, 2024
-## Agenda
-- 10m News & Activity
-  - 🔔 Reminder: @riverma fall plans and @hookhua leadership
-  - GitHub co-pilot license conversations ongoing
-    - Galen is working on developing a GenAI best practice
-  - 🔌 Infusion updates we're aware of
-     - OPERA: product website (PR: https://github.com/NASA-AMMOS/slim/pull/169) infused
-     - Mission control systems integration, test & development group discussions for SLIM infusion (Gus Razo's group) 
-     - SPHEREx: Caltech project (Rishi will follow up and connect them with the SLIM team) 
-     - Any other updates?
-- 15m Topic: SLIM-CLI updates
-  - Discuss infusion goals: IDS and Unity (KS will follow up and infuse slim-cli by end of September)
-  - Feedback / discussion notes:
-    - Paul suggested integrating complete information, including slim leaderboard and slim-cli.  
-  - slim-cli improvement & bug fixes: Pypi package by @nutjob4life (`pip install slim-cli`), unit tests, forking/custom-remote support, prompt improvement by @riverma, best practice link fix, proper error message & exit when OpenAI/Azure key missing by @yunks128
-  - current issues: https://github.com/NASA-AMMOS/slim-cli/issues
-- 15m Next SLIM release:
-  - See draft notes by clicking "Generate release notes" here: https://github.com/NASA-AMMOS/slim/releases/new
-  - Feedback / discussion notes:
-    - Automatically release with every PR
-- 10m Product & Docs Website 
-  - Discuss PR: https://github.com/NASA-AMMOS/slim/pull/169
-  - Feedback / discussion notes:
-- 10m Topic: FY25 Q1 plan - continuous delivery
-- SLIM casual lunch time after the community meeting 
