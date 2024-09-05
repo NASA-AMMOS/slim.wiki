@@ -127,7 +127,7 @@
 - 5m Open Pull Requests:
   - Overview and discussion https://github.com/NASA-AMMOS/slim/pulls
 
-# September 4th, 2024
+# September 5th, 2024
 ## Agenda
 - 10m News & Activity
   - 🔔 Reminder: @riverma fall plans and @hookhua leadership
