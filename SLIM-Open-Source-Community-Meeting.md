@@ -134,10 +134,13 @@
   - GitHub co-pilot license conversations ongoing
   - 🔌 Infusion updates we're aware of
      - OPERA: product website (PR: https://github.com/NASA-AMMOS/slim/pull/169) infused
+     - Mission control systems integration, test & development group discussions for SLIM infusion (Gus Razo's group) 
      - Any other updates?
 - 15m Topic: SLIM-CLI updates
   - Discuss infusion goals: IDS and Unity
   - Feedback / discussion notes:
+  - slim-cli improvement & bug fixes: Pypi package by @nutjob4life (`pip install slim-cli`), unit tests, forking/custom-remote support, prompt improvement by @riverma, best practice link fix, proper error message & exit when OpenAI/Azure key missing by @yunks128
+  - current issues: https://github.com/NASA-AMMOS/slim-cli/issues
 - 15m Next SLIM release:
   - See draft notes by clicking "Generate release notes" here: https://github.com/NASA-AMMOS/slim/releases/new
   - Feedback / discussion notes:
