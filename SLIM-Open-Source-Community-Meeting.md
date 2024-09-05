@@ -127,4 +127,21 @@
 - 5m Open Pull Requests:
   - Overview and discussion https://github.com/NASA-AMMOS/slim/pulls
 
+# September 4th, 2024
+## Agenda
+- 10m News & Activity
+  - 🔔 Reminder: @riverma fall plans and @hookhua leadership
+  - GitHub co-pilot license conversations ongoing
+  - 🔌 Infusion updates we're aware of
+     - OPERA: product website (PR: https://github.com/NASA-AMMOS/slim/pull/169) infused
+     - Any other updates?
+- 15m Topic: SLIM-CLI updates
+  - Discuss infusion goals: IDS and Unity
+  - Feedback / discussion notes:
+- 15m Next SLIM release:
+  - See draft notes by clicking "Generate release notes" here: https://github.com/NASA-AMMOS/slim/releases/new
+  - Feedback / discussion notes:
+- 10m Product & Docs Website 
+  - Discuss PR: https://github.com/NASA-AMMOS/slim/pull/169
+  - Feedback / discussion notes:
 
