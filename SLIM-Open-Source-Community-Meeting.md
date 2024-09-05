@@ -147,4 +147,4 @@
 - 10m Product & Docs Website 
   - Discuss PR: https://github.com/NASA-AMMOS/slim/pull/169
   - Feedback / discussion notes:
-
+- 10m Topic: FY25 Q1 plan - continuous deployment?
