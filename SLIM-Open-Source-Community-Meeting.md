@@ -6,13 +6,11 @@
   - 🔌 Infusion updates we're aware of
      - SPHEREx, MAAP
      - Unity: updated [leaderboard](https://github.com/NASA-AMMOS/slim-leaderboard/blob/main/examples/slim-unity-leaderboard.md), pull request of testing plan for all repositories, slim-cli readme update on infusion to multiple repositories
+     - `slim-cli` infusion to any other projects?  
      - Any other updates?
-- 10m Topic: SLIM-CLI updates
-  - Discuss infusion goals: Unity (KS will follow up and infuse slim-cli by end of September), any other projects? 
-  - Feedback / discussion notes:
-- 15m Next SLIM release:
-  - See draft notes by clicking "Generate release notes" here: https://github.com/NASA-AMMOS/slim/releases/new
-  - Feedback / discussion notes:
+- 15m suggestions from community:
+     - Cookie cutter (Lewis McGibbney)
+     - slim-starterkit-python template for JPL innersource projects? (Godwin Shen)  
 - 10m Product & Docs Website 
   - Discuss PR: https://github.com/NASA-AMMOS/slim/pull/169
   - Feedback / discussion notes:
