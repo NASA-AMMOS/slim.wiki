@@ -4,13 +4,16 @@
   - @hookhua leadership
   - Galen on developing a GenAI best practice
   - 🔌 Infusion updates we're aware of
-     - SPHEREx, MAAP
+     - SPHEREx
      - Unity: updated [leaderboard](https://github.com/NASA-AMMOS/slim-leaderboard/blob/main/examples/slim-unity-leaderboard.md), pull request of testing plan for all repositories, slim-cli readme update on infusion to multiple repositories
-     - `slim-cli` infusion to any other projects?  
+     - `slim-cli` infusion to any other projects?
+     - potential new infusions
+        - MAAP
+        - RAPID
      - Any other updates?
 - 15m suggestions from community:
      - Cookie cutter (Lewis McGibbney)
-     - slim-starterkit-python template for JPL innersource projects? (Godwin Shen)  
+     - slim-starterkit-python template for JPL GHE innersource projects? (Godwin Shen)  
 - 10m Product & Docs Website 
   - Discuss PR: https://github.com/NASA-AMMOS/slim/pull/169
   - Feedback / discussion notes:
