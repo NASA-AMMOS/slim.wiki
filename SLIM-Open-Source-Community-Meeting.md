@@ -1,3 +1,24 @@
+# September 18th, 2024
+## Agenda
+- 10m News & Activity
+  - @hookhua leadership
+  - Galen on developing a GenAI best practice
+  - 🔌 Infusion updates we're aware of
+     - SPHEREx, MAAP
+     - Unity: updated [leaderboard](https://github.com/NASA-AMMOS/slim-leaderboard/blob/main/examples/slim-unity-leaderboard.md), pull request of testing plan for all repositories, slim-cli readme update on infusion to multiple repositories
+     - Any other updates?
+- 10m Topic: SLIM-CLI updates
+  - Discuss infusion goals: Unity (KS will follow up and infuse slim-cli by end of September), any other projects? 
+  - Feedback / discussion notes:
+- 15m Next SLIM release:
+  - See draft notes by clicking "Generate release notes" here: https://github.com/NASA-AMMOS/slim/releases/new
+  - Feedback / discussion notes:
+- 10m Product & Docs Website 
+  - Discuss PR: https://github.com/NASA-AMMOS/slim/pull/169
+  - Feedback / discussion notes:
+- 10m Topic: FY25 Q1 plan - continuous delivery
+- SLIM casual lunch time after the community meeting 
+
 # September 5th, 2024
 ## Agenda
 - 10m News & Activity
