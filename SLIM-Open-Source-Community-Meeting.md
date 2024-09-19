@@ -27,11 +27,12 @@
           - platform code repos
           - UWG code repos
             - some of the code is in gitlab and some in github.
-               - open ticket for testing on gitlab (todo @ks)
+              - open ticket for testing on gitlab (todo @ks)
           - collaboration opportunities with NISAR?
+              - many of this community code is in gitlab
         - Routing Application for Parallel computatIon of Discharge (RAPID)
           - https://github.com/c-h-david/rapid/
-          - SLIMT best practices open science from the start, different from existing SLIM software developer centric repos.
+          - SLIM best practices open science from the start, different from existing SLIM software developer centric repos.
      - Any other updates?
      - what is SLIM's readiness for projects with existing gitlab repos?
        - should SLIM CLI be less focused on github? graphql on github may not be as portable to other repos like gitlab and bitbucket.
