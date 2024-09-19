@@ -1,7 +1,7 @@
 # September 18th, 2024
 ## Agenda
 - 10m News & Activity
-  - @hookhua leadership
+  - @hookhua filling in leadership while Rishi out
   - Galen on developing a GenAI best practice
   - 🔌 Infusion updates we're aware of
      - SPHEREx
@@ -9,14 +9,19 @@
      - `slim-cli` infusion to any other projects?
      - potential new infusions
         - MAAP
-        - RAPID
+        - Routing Application for Parallel computatIon of Discharge (RAPID)
+          - https://github.com/c-h-david/rapid/
+          - SLIMT best practices open science from the start, different from existing SLIM software developer centric repos.
      - Any other updates?
 - 15m suggestions from community:
-     - Cookie cutter (Lewis McGibbney)
-     - slim-starterkit-python template for JPL GHE innersource projects? (Godwin Shen)  
+     - Cookiecutter (Lewis McGibbney)
+        - https://github.com/cookiecutter/cookiecutter
+        - A cross-platform command-line utility that creates projects from cookiecutters (project templates), e.g. Python package projects, C projects. 
+     - slim-starterkit-python template for JPL GHE innersource projects? (Godwin Shen)
 - 10m Product & Docs Website 
   - Discuss PR: https://github.com/NASA-AMMOS/slim/pull/169
   - Feedback / discussion notes:
+    - RAPID has paint-point of how best to evaluate public PRs
 - 10m Topic: FY25 Q1 plan - continuous delivery
 - SLIM casual lunch time after the community meeting 
 
