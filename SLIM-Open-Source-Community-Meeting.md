@@ -3,6 +3,17 @@
 - 10m News & Activity
   - @hookhua filling in leadership while Rishi out
   - Galen on developing a GenAI best practice
+    - evaluation of different LLM models, best practices for code development, 
+    - one gap we experience is best practices for a code repo for how to structure utilization of LLM such that we can switch out different models when newer models are released. e.g. OpenAI o1 vs 4o as a seamless change.
+    - handling large diversity of models and constant flux
+    - best practices use of LLM for code gen.
+    - we should put this into a ticket. (todo)
+  - John has task working on user support tool by plugging into hugging-face.
+    - will add ticket on best practices for ai user chatbot. how to structure LLM-based chatbot code for user support documentation. (todo)
+    - what are costs associated with this? citizen science non-profit open source project.
+  - access to GPUs for development?
+    - JPL HPC program has some H100 GPUs with 64GB memory supporting 70B parameter llama models
+    - ITSD Azure OpenAI API CoPilot pilot project - free for now, there is a possibility that they may start charging in FY25
   - 🔌 Infusion updates we're aware of
      - SPHEREx: will be following up. internal code repos at Caltech.
      - Unity: updated [leaderboard](https://github.com/NASA-AMMOS/slim-leaderboard/blob/main/examples/slim-unity-leaderboard.md), pull request of testing plan for all repositories, slim-cli readme update on infusion to multiple repositories
