@@ -4,11 +4,14 @@
   - @hookhua filling in leadership while Rishi out
   - Galen on developing a GenAI best practice
   - 🔌 Infusion updates we're aware of
-     - SPHEREx
+     - SPHEREx: will be following up. internal code repos at Caltech.
      - Unity: updated [leaderboard](https://github.com/NASA-AMMOS/slim-leaderboard/blob/main/examples/slim-unity-leaderboard.md), pull request of testing plan for all repositories, slim-cli readme update on infusion to multiple repositories
      - `slim-cli` infusion to any other projects?
      - potential new infusions
         - MAAP
+          - platform code repos
+          - UWG code repos
+          - collaboration opportunities with NISAR?
         - Routing Application for Parallel computatIon of Discharge (RAPID)
           - https://github.com/c-h-david/rapid/
           - SLIMT best practices open science from the start, different from existing SLIM software developer centric repos.
