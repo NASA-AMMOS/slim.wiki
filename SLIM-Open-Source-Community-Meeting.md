@@ -1,3 +1,15 @@
+# October 3rd, 2024
+## Agenda
+- 10m News & Activity
+
+- 15m suggestions from community:
+     - Cookiecutter (Lewis McGibbney)
+        - https://github.com/cookiecutter/cookiecutter
+        - A cross-platform command-line utility that creates projects from cookiecutters (project templates), e.g. Python package projects, C projects. 
+     - slim-starterkit-python template for JPL GHE innersource projects? (Godwin Shen)
+     - #slim-users public-facing slack channel (Paul Ramirez) 
+
+
 # September 18th, 2024
 ## Agenda
 - 10m News & Activity
