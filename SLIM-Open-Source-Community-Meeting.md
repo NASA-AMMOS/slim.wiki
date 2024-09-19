@@ -1,14 +1,15 @@
 # September 18th, 2024
 ## Agenda
 - 10m News & Activity
-  - @hookhua filling in leadership while Rishi out
+  - @hookhua filling in leadership while @rishiverma out
   - Galen on developing a GenAI best practice
     - evaluation of different LLM models, best practices for code development, 
     - one gap we experience is best practices for a code repo for how to structure utilization of LLM such that we can switch out different models when newer models are released. e.g. OpenAI o1 vs 4o as a seamless change.
     - handling large diversity of models and constant flux
     - best practices use of LLM for code gen.
-    - we should put this into a ticket. (todo)
-  - John has task working on user support tool by plugging into hugging-face.
+    - we should put this into a ticket. assign to @galen (todo)
+    - @hookhua: opportunity for adding best practices on prompt engineering for thinking step-by-step, agentic step and reasoning, reflectoin, and safety alignment. But many newer models like OpenAI o1 does this built-in. So what are some recommendations by model types?
+  - @John has task working on user support tool by plugging into hugging-face.
     - will add ticket on best practices for ai user chatbot. how to structure LLM-based chatbot code for user support documentation. (todo)
     - what are costs associated with this? citizen science non-profit open source project.
   - access to GPUs for development?
