@@ -18,7 +18,10 @@
   - 🔌 Infusion updates we're aware of
      - SPHEREx: will be following up. internal code repos at Caltech.
      - Unity: updated [leaderboard](https://github.com/NASA-AMMOS/slim-leaderboard/blob/main/examples/slim-unity-leaderboard.md), pull request of testing plan for all repositories, slim-cli readme update on infusion to multiple repositories
+       - many not yet updated with: GitHub: Vulnerability Alerts 	GitHub: Code Scanning Alerts 	GitHub: Secret Scanning Alerts 	Secrets Detection 	Governance Model 	Continuous Testing Plan
      - `slim-cli` infusion to any other projects?
+       - @ks trying it with ROSA (robot operating service agent?) repos and infusing best practices.
+          - what is the state? any feedback? will follow up. encourage to use github discussions to foster community (todo)
      - potential new infusions
         - MAAP
           - platform code repos
