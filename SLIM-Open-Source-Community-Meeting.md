@@ -37,7 +37,10 @@
             - open science community engagement
             - derivative work
             - attribution
-            - citations of code, model, and datasets
+            - citations of published works, code, model, and datasets.
+         - Zenodo
+           - PDS also uses Zenodo for publishing artifacts and DOI citations.
+           - on ImgSPEC/SISTER, we worked ORNL DAAC and LP DAAC. DAACs handled Zenodo.
      - Any other updates?
      - what is SLIM's readiness for projects with existing gitlab repos?
        - should SLIM CLI be less focused on github? graphql on github may not be as portable to other repos like gitlab and bitbucket.
