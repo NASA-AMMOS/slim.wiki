@@ -12,6 +12,9 @@
 - 10m discussion on Q1 FY25 focus topic (continuous delivery):
      - https://github.com/NASA-AMMOS/slim/issues/69#issuecomment-2386755106
 
+- 10m Governance model infusion to medium or large size teams
+     - 
+
 # September 18th, 2024
 ## Agenda
 - 10m News & Activity
