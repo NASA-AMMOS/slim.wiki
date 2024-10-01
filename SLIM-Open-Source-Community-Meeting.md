@@ -9,6 +9,8 @@
      - slim-starterkit-python template for JPL GHE innersource projects? (Godwin Shen)
      - #slim-users public-facing slack channel (Paul Ramirez) 
 
+- 10m discussion on Q1 FY25 focus topic (continuous delivery):
+     - https://github.com/NASA-AMMOS/slim/issues/69#issuecomment-2386755106
 
 # September 18th, 2024
 ## Agenda
