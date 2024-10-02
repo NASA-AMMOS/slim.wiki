@@ -1,19 +1,44 @@
 # October 3rd, 2024
 ## Agenda
+
 - 10m News & Activity
+  - Continuous testing plan best practice is **infused** into JPL's ROSA (Robot Operating System Agent)
+    - Much thanks to Rob Royce
+    - https://github.com/nasa-jpl/rosa/pull/24
 
 - 15m suggestions from community:
-     - Cookiecutter (Lewis McGibbney)
-        - https://github.com/cookiecutter/cookiecutter
-        - A cross-platform command-line utility that creates projects from cookiecutters (project templates), e.g. Python package projects, C projects. 
-     - slim-starterkit-python template for JPL GHE innersource projects? (Godwin Shen)
-     - #slim-users public-facing slack channel (Paul Ramirez) 
+    - Cookiecutter (Lewis McGibbney)
+       - https://github.com/cookiecutter/cookiecutter
+       - A cross-platform command-line utility that creates projects from cookiecutters (project templates), e.g. Python package projects, C projects. 
+    - slim-starterkit-python template for JPL GHE innersource projects? (Godwin Shen)
+    - #slim-users public-facing slack channel (Paul Ramirez) 
 
 - 10m discussion on Q1 FY25 focus topic (continuous delivery):
-     - https://github.com/NASA-AMMOS/slim/issues/69#issuecomment-2386755106
+     - [New Process Improvement Need]: Continuous Delivery
+[#69](https://github.com/NASA-AMMOS/slim/issues/69#issuecomment-2386755106)
+     - potential next steps?
+       - Finalize Repository and Naming Conventions
+         - Several repository and naming conventions are outlined (e.g., PyPI, DockerHub, Maven).
+         - Confirm and document the agreed-upon repository choices, especially for large datasets. Need to decide whether AWS CodeArtifact should be integrated or rejected.
+       - Automation for CI/CD Pipeline
+         - The primary need is to automate the build and push processes to the chosen repositories. GitHub Actions/Workflows is the suggested tool.
+         - Create and share reusable workflow templates for common repositories like PyPI, Maven, and DockerHub.
+       - Handling Large Test Data
+         - You may centralize smaller test datasets (<2GB) in cloud-based version control systems (VCS) like GitHub Releases, but larger datasets need a solution, possibly using S3 or DAAC for Earth data.
+         - Define a clear storage and retrieval strategy for both small and large test data, including cost considerations for S3.
+         - Set up scripts or workflows to handle dataset uploading, retention, and versioning.
+       - Guide Creation
+         - A SLIM best practices guide is needed to compile all the aforementioned strategies, repository decisions, automation workflows, and versioning schemes.
+         - Draft the continuous delivery guide, starting with the repository, automation, and versioning steps. This guide can be integrated into the repository's docs folder.
+       - Continuous Testing Integration
+         - Since the continuous delivery process also involves ensuring that packages are tested before release, integrating a continuous testing strategy will strengthen the CD process.
+         - Build upon the recent Continuous Testing Guide ([New Best Practice Guide]: Continuous Testing Guide and Checklist #110) by linking the testing pipeline to the delivery pipeline, ensuring tests are automatically executed before artifacts are published.
 
 - 10m Governance model infusion to medium or large size teams
-     - 
+     - https://nasa-ammos.github.io/slim/docs/guides/governance/governance-model/
+     - [Multiple Governance Models #170](https://github.com/NASA-AMMOS/slim/pull/170)
+     - “Recommending three governance models to handle full scope of governance needs institutionally at NASA.”
+     - Initial governance model was small size. New recommendation includes three types. Is there an IDS project other than small that could infuse this?
 
 # September 18th, 2024
 ## Agenda
