@@ -10,10 +10,10 @@
     - Cookiecutter (Lewis McGibbney)
        - https://github.com/cookiecutter/cookiecutter
        - A cross-platform command-line utility that creates projects from cookiecutters (project templates), e.g. Python package projects, C projects.
-    - [Python Starter Kit: Trusted publishing and documentation refresh #167](https://github.com/NASA-AMMOS/slim/issues/167) (John Engelke)
     - [Guide on Code Security Scanning #148](https://github.com/NASA-AMMOS/slim/pull/148)
        - https://github.com/NASA-AMMOS/slim/pull/148#issuecomment-2240048198
           - Jeff asked: "It would be helpful to get an example of how to use sonarCloud and sonarQube in the action to align with updated guidance from NASA MGSS. Some of this work my already have been performed by Elyssa but it would be good to have it documented here as well."
+    - [Python Starter Kit: Trusted publishing and documentation refresh #167](https://github.com/NASA-AMMOS/slim/issues/167) (John Engelke)
     - slim-starterkit-python template for JPL GHE innersource projects? (Godwin Shen)
     - #slim-users public-facing slack channel (Paul Ramirez) 
     - [Multiple Governance Models #170](https://github.com/NASA-AMMOS/slim/pull/170)
