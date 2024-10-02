@@ -1,19 +1,30 @@
 # October 3rd, 2024
 ## Agenda
 
-- 10m News & Activity
+- 5m News & Activity
   - Continuous testing plan best practice is **infused** into JPL's ROSA (Robot Operating System Agent)
     - Much thanks to Rob Royce
     - https://github.com/nasa-jpl/rosa/pull/24
 
-- 15m suggestions from community:
+- 30m suggestions from community:
     - Cookiecutter (Lewis McGibbney)
        - https://github.com/cookiecutter/cookiecutter
-       - A cross-platform command-line utility that creates projects from cookiecutters (project templates), e.g. Python package projects, C projects. 
+       - A cross-platform command-line utility that creates projects from cookiecutters (project templates), e.g. Python package projects, C projects.
+    - [Python Starter Kit: Trusted publishing and documentation refresh #167](https://github.com/NASA-AMMOS/slim/issues/167) (John Engelke)
+    - [Guide on Code Security Scanning #148](https://github.com/NASA-AMMOS/slim/pull/148)
+       - https://github.com/NASA-AMMOS/slim/pull/148#issuecomment-2240048198
+          - Jeff asked: "It would be helpful to get an example of how to use sonarCloud and sonarQube in the action to align with updated guidance from NASA MGSS. Some of this work my already have been performed by Elyssa but it would be good to have it documented here as well."
     - slim-starterkit-python template for JPL GHE innersource projects? (Godwin Shen)
     - #slim-users public-facing slack channel (Paul Ramirez) 
+    - [Multiple Governance Models #170](https://github.com/NASA-AMMOS/slim/pull/170)
+       - https://nasa-ammos.github.io/slim/docs/guides/governance/governance-model/
+       - “Recommending three governance models to handle full scope of governance needs institutionally at NASA.”
+          - Governance model infusion to medium or large size teams
+       - Infusion
+          - Initial governance model was small size. New recommendation includes three types.
+          - Is there an IDS project other than small that could infuse this?
 
-- 10m discussion on Q1 FY25 focus topic (continuous delivery):
+- 15m discussion on Q1 FY25 focus topic (continuous delivery):
      - [New Process Improvement Need]: Continuous Delivery
 [#69](https://github.com/NASA-AMMOS/slim/issues/69#issuecomment-2386755106)
      - potential next steps?
@@ -34,11 +45,6 @@
          - Since the continuous delivery process also involves ensuring that packages are tested before release, integrating a continuous testing strategy will strengthen the CD process.
          - Build upon the recent Continuous Testing Guide ([New Best Practice Guide]: Continuous Testing Guide and Checklist #110) by linking the testing pipeline to the delivery pipeline, ensuring tests are automatically executed before artifacts are published.
 
-- 10m Governance model infusion to medium or large size teams
-     - https://nasa-ammos.github.io/slim/docs/guides/governance/governance-model/
-     - [Multiple Governance Models #170](https://github.com/NASA-AMMOS/slim/pull/170)
-     - “Recommending three governance models to handle full scope of governance needs institutionally at NASA.”
-     - Initial governance model was small size. New recommendation includes three types. Is there an IDS project other than small that could infuse this?
 
 # September 18th, 2024
 ## Agenda
