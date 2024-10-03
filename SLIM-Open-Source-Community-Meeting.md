@@ -1,3 +1,11 @@
+# parking lot
+- RAPID: expectations.md and code of conduct, governance
+- Cookiecutter (Lewis McGibbney)
+       - https://github.com/cookiecutter/cookiecutter
+       - A cross-platform command-line utility that creates projects from cookiecutters (project templates), e.g. Python package projects, C projects.
+- MAAP infusion efforts
+
+
 # October 3rd, 2024
 ## Agenda
 
@@ -7,9 +15,7 @@
     - https://github.com/nasa-jpl/rosa/pull/24
 
 - 30m suggestions from community:
-    - Cookiecutter (Lewis McGibbney)
-       - https://github.com/cookiecutter/cookiecutter
-       - A cross-platform command-line utility that creates projects from cookiecutters (project templates), e.g. Python package projects, C projects.
+
     - [Guide on Code Security Scanning #148](https://github.com/NASA-AMMOS/slim/pull/148)
        - https://github.com/NASA-AMMOS/slim/pull/148#issuecomment-2240048198
           - Jeff asked: "It would be helpful to get an example of how to use sonarCloud and sonarQube in the action to align with updated guidance from NASA MGSS. Some of this work my already have been performed by Elyssa but it would be good to have it documented here as well."
