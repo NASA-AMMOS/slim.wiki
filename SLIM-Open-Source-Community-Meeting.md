@@ -13,12 +13,38 @@
   - Continuous testing plan best practice is **infused** into JPL's ROSA (Robot Operating System Agent)
     - Much thanks to Rob Royce
     - https://github.com/nasa-jpl/rosa/pull/24
+    - how was PR initiated?
+      - this infusion used the SLIM-CLI-generated best practice
+      - CLI scans and generated testing plan, then submitted PR.
+      - opportunity for CLI usage by external repo (outside of AMMOS) for best practices of using CLI.
+        - action item: @KS - SLIM-CLI readme could include some of these examples.
+        - @RobRoyce could also try the contribution back to SLIM.
+        - _this example highlights external community contribution._
+   - @Sean usage of SLIM in PDS
+     - image security also now being used in PDS
+     - this has impacts of two-way contributions
 
 - 30m suggestions from community:
 
     - [Guide on Code Security Scanning #148](https://github.com/NASA-AMMOS/slim/pull/148)
        - https://github.com/NASA-AMMOS/slim/pull/148#issuecomment-2240048198
           - Jeff asked: "It would be helpful to get an example of how to use sonarCloud and sonarQube in the action to align with updated guidance from NASA MGSS. Some of this work my already have been performed by Elyssa but it would be good to have it documented here as well."
+       - Public repos of MGSS accidentally had sonarcloud scanning enabled. e.g. FEI.
+       - How generalized should the best practices guide be?
+         - sonarQube is a technology solution used at JPL. Not all repos may be using this.
+         - The landscape of MGSS scanning guidance has shifted to more open source scanners.
+         - Should the guide cite JPL-specific tools in use?
+         - CMU has recommendations (report) on code scanning, with eye towards NASA AMMOS and with SLIM.
+           - an CMU SEI person can contribute via SLIM to the code security scanning guide.
+         - We can offer some options to people, and modify it for their own project-specific use.
+           - Generic decision tree approach recommendation over technology selection.
+         - We will need to keep these guides decoupled: JPL-internal projects (on JPL GHE) and public projects (on github)
+           - JPL GHE has enabled github-actions so this helps to normalized the recommendations across internal and public repos.
+         - Can we create PRs to help bootstrap projects?
+            - common compliance
+            - testing frameworks
+
+
     - [Python Starter Kit: Trusted publishing and documentation refresh #167](https://github.com/NASA-AMMOS/slim/issues/167) (John Engelke)
     - slim-starterkit-python template for JPL GHE innersource projects? (Godwin Shen)
     - #slim-users public-facing slack channel (Paul Ramirez) 
