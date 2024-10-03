@@ -4,6 +4,7 @@
        - https://github.com/cookiecutter/cookiecutter
        - A cross-platform command-line utility that creates projects from cookiecutters (project templates), e.g. Python package projects, C projects.
 - MAAP infusion efforts
+- slim-starterkit-python template for JPL GHE innersource projects? (Godwin Shen)
 
 
 # October 3rd, 2024
@@ -31,6 +32,7 @@
           - Jeff asked: "It would be helpful to get an example of how to use sonarCloud and sonarQube in the action to align with updated guidance from NASA MGSS. Some of this work my already have been performed by Elyssa but it would be good to have it documented here as well."
        - Public repos of MGSS accidentally had sonarcloud scanning enabled. e.g. FEI.
        - How generalized should the best practices guide be?
+         - "how prescriptive should the recommendations be?"
          - sonarQube is a technology solution used at JPL. Not all repos may be using this.
          - The landscape of MGSS scanning guidance has shifted to more open source scanners.
          - Should the guide cite JPL-specific tools in use?
@@ -43,11 +45,33 @@
          - Can we create PRs to help bootstrap projects?
             - common compliance
             - testing frameworks
-
+       - Sonar Cloud is managed services, Sonar Qube is what JPL uses.
+       - Keep with nomenclature of inner source and outer source
+         - current consolidated list allows users to make their own decision.
+       - JPL also uses tool Scrub, easy UI, report generation. includes code-QL.
+         - this is a NASA-wide tool. "inner" here is NASA-wide.
+         - https://github.com/nasa/scrub/
 
     - [Python Starter Kit: Trusted publishing and documentation refresh #167](https://github.com/NASA-AMMOS/slim/issues/167) (John Engelke)
-    - slim-starterkit-python template for JPL GHE innersource projects? (Godwin Shen)
-    - #slim-users public-facing slack channel (Paul Ramirez) 
+      - John at testing phase before ready for potential infusion projects can try.
+      - should CAE be involve/inform of this?
+      - action item: @Paul/@Hook to reach out to CAE, Alex Decharez?
+      - CAE also has existing guides that overlaps with SLIM
+      - isn't CAE already like the implementing body?
+      - SLIM can help funnel users to CAE tools.
+
+    - #slim-users public-facing slack channel (Paul Ramirez)
+      - NASA AMMOS slack org
+        - has user channel that is _linked_ to channel #nasa-ammos-aerie-users in JPL slack org
+        - #mmgis-users
+        - would SLIM like something similar
+        - in conversations with NASA HQ if AMMOS slack org can take on public slack accounts...
+      - how to we engage broader NASA community
+      - upcoming use case: MAAP has its own slack org that we can also link with for engagement.
+      - NASA slack org has more requirements for public users to join
+      - _Paul suggests to specifically link AMMOS slack org and JPL slack org. Implies new users will need to join AMMOS to be linked to JPL Slack #slim-users_
+
+
     - [Multiple Governance Models #170](https://github.com/NASA-AMMOS/slim/pull/170)
        - https://nasa-ammos.github.io/slim/docs/guides/governance/governance-model/
        - “Recommending three governance models to handle full scope of governance needs institutionally at NASA.”
