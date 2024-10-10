@@ -1,5 +1,5 @@
 # parking lot
-- RAPID: expectations.md and code of conduct, governance
+- RAPID: expectations.md and code of conduct, governance ([work in progress](https://github.com/yunks128/slim/blob/main/docs/guides/governance/contributions/code-of-conduct/EXPECTATIONS.md)) [issue #173](https://github.com/NASA-AMMOS/slim/issues/173)
 - Cookiecutter (Lewis McGibbney)
        - https://github.com/cookiecutter/cookiecutter
        - A cross-platform command-line utility that creates projects from cookiecutters (project templates), e.g. Python package projects, C projects.
