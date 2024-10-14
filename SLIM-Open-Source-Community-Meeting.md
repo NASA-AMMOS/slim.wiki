@@ -1,5 +1,7 @@
 # parking lot
 - RAPID: expectations.md and code of conduct, governance ([work in progress](https://github.com/yunks128/slim/blob/main/docs/guides/governance/contributions/code-of-conduct/EXPECTATIONS.md)) [issue #173](https://github.com/NASA-AMMOS/slim/issues/173)
+  - started a [document of expectation/code of conduct](https://github.com/yunks128/slim/blob/main/docs/guides/governance/contributions/code-of-conduct/EXPECTATIONS.md) for open science to reflect our current discussion in this issue: https://github.com/NASA-AMMOS/slim/issues/173
+  - slim-leaderboard : can scan which best practices are missing in RAPID: https://github.com/c-h-david/rapid
 
 - [Multiple Governance Models #170](https://github.com/NASA-AMMOS/slim/pull/170)
        - https://nasa-ammos.github.io/slim/docs/guides/governance/governance-model/
