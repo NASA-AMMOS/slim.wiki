@@ -1,10 +1,6 @@
 # parking lot
 - RAPID: expectations.md and code of conduct, governance ([work in progress](https://github.com/yunks128/slim/blob/main/docs/guides/governance/contributions/code-of-conduct/EXPECTATIONS.md)) [issue #173](https://github.com/NASA-AMMOS/slim/issues/173)
-- Cookiecutter (Lewis McGibbney)
-       - https://github.com/cookiecutter/cookiecutter
-       - A cross-platform command-line utility that creates projects from cookiecutters (project templates), e.g. Python package projects, C projects.
-- MAAP infusion efforts
-- slim-starterkit-python template for JPL GHE innersource projects? (Godwin Shen)
+
 - [Multiple Governance Models #170](https://github.com/NASA-AMMOS/slim/pull/170)
        - https://nasa-ammos.github.io/slim/docs/guides/governance/governance-model/
        - “Recommending three governance models to handle full scope of governance needs institutionally at NASA.”
@@ -12,7 +8,29 @@
        - Infusion
           - Initial governance model was small size. New recommendation includes three types.
           - Is there an IDS project other than small that could infuse this?
-- [New Process Improvement Need]: Continuous Delivery
+
+# October 17, 2024
+## Agenda
+
+- News & Activity
+  - results of ROSES F.7 OSTFL proposal awards
+    - F-Prime got "selected". Was Rishi/SLIM part of this proposal?
+    - HySDS got "selectable"
+    - RAPID ?? (SLIM was part of this)
+    - SDAP: not selected
+
+- suggestions from community:
+
+  - Cookiecutter (Lewis McGibbney)
+       - https://github.com/cookiecutter/cookiecutter
+       - A cross-platform command-line utility that creates projects from cookiecutters (project templates), e.g. Python package projects, C projects.
+
+  - MAAP infusion efforts
+    - share new infusion and get suggestions from community
+
+  - slim-starterkit-python template for JPL GHE innersource projects? (Godwin Shen)
+
+  - [New Process Improvement Need]: Continuous Delivery
 [#69](https://github.com/NASA-AMMOS/slim/issues/69#issuecomment-2386755106)
      - potential next steps?
        - Finalize Repository and Naming Conventions
