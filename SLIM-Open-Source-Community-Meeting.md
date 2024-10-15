@@ -15,6 +15,7 @@
 ## Agenda
 
 - News & Activity
+  - Please note that the next meeting on October 31, 2024, will take place in room 168-532, instead of the usual 168-425, due to the Section 398 Halloween event.
   - results of ROSES F.7 OSTFL proposal awards
     - F-Prime got "selected". Was Rishi/SLIM part of this proposal?
     - HySDS got "selectable"
