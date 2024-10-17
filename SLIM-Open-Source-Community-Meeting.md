@@ -17,10 +17,14 @@
 - News & Activity
   - Please note that the next meeting on October 31, 2024, will take place in room 168-532, instead of the usual 168-425, due to the Section 398 Halloween event.
   - results of ROSES F.7 OSTFL proposal awards
+    - 14% success rate.
+    - There was less funding to F.7 program areas and so they could not fund everything they had intended.
     - F-Prime got "selected". Was Rishi/SLIM part of this proposal?
     - HySDS got "selectable"
-    - RAPID ?? (SLIM was part of this)
+    - MMGIS got "selectable"
     - SDAP: not selected
+    - AERIE: got "selectable"
+  - ES2A RAPIDS: year 1 includes 0.15 FTE for SLIM involvement.
 
 - suggestions from community:
 
@@ -30,6 +34,9 @@
 
   - MAAP infusion efforts
     - share new infusion and get suggestions from community
+    - infusion will be with new community of science users, and not just platform developers.
+    - We can clarify how SLIM is difference from TOPS.
+      - How SLIM contributes to TOPS objectives.
 
   - slim-starterkit-python template for JPL GHE innersource projects? (Godwin Shen) [#175](https://github.com/NASA-AMMOS/slim/issues/175)
 
