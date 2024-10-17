@@ -81,6 +81,10 @@
          - Create and share reusable workflow templates for common repositories like PyPI, Maven, and DockerHub.
        - Handling Large Test Data
          - You may centralize smaller test datasets (<2GB) in cloud-based version control systems (VCS) like GitHub Releases, but larger datasets need a solution, possibly using S3 or DAAC for Earth data.
+            - devs have tried splitting large files.
+            - gitlfs backed by artifactory
+            - Zenodo has repo limits of 50GB
+            - TOPS has requirement for NASA to have a referencable software copy
          - Define a clear storage and retrieval strategy for both small and large test data, including cost considerations for S3.
          - Set up scripts or workflows to handle dataset uploading, retention, and versioning.
        - Guide Creation
@@ -89,6 +93,10 @@
        - Continuous Testing Integration
          - Since the continuous delivery process also involves ensuring that packages are tested before release, integrating a continuous testing strategy will strengthen the CD process.
          - Build upon the recent Continuous Testing Guide ([New Best Practice Guide]: Continuous Testing Guide and Checklist #110) by linking the testing pipeline to the delivery pipeline, ensuring tests are automatically executed before artifacts are published.
+     - Other projects have elements of this. Should we check with them? e.g. MIPL, NISAR, SWOT, OPERA, SMAP, etc.
+     - This seems to be a large ticket. Should it be broken up into smaller items? different guides from CD, CI, CD
+     - Prior approach is smaller concrete implementations and write guide for each.
+
 
 
 # October 3rd, 2024
