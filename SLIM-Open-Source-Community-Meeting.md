@@ -11,6 +11,21 @@
           - Initial governance model was small size. New recommendation includes three types.
           - Is there an IDS project other than small that could infuse this?
 
+  - slim-starterkit-python template for JPL GHE innersource projects? (Godwin Shen) [#175](https://github.com/NASA-AMMOS/slim/issues/175)
+
+  - Cookiecutter (Lewis McGibbney)
+       - https://github.com/cookiecutter/cookiecutter
+       - A cross-platform command-line utility that creates projects from cookiecutters (project templates), e.g. Python package projects, C projects.
+
+  - NASA Software Slack org that is open
+    - Would NASA AMMOS be willing to host this?
+    - AMMOS Slack is currently free-tier (therefore limits to 10K messages rolling)
+
+  - SLIM engagement with TOPS
+    - We can clarify how SLIM is difference from TOPS.
+
+
+
 # October 17, 2024
 ## Agenda
 
@@ -28,17 +43,23 @@
 
 - suggestions from community:
 
-  - Cookiecutter (Lewis McGibbney)
-       - https://github.com/cookiecutter/cookiecutter
-       - A cross-platform command-line utility that creates projects from cookiecutters (project templates), e.g. Python package projects, C projects.
-
   - MAAP infusion efforts
-    - share new infusion and get suggestions from community
-    - infusion will be with new community of science users, and not just platform developers.
+    - Share new infusion and get suggestions from community
+    - Infusion will be with new community of science users, and not just platform developers.
+    - Many of the users are at UMD and international (e.g. ESA, CEOS)
     - We can clarify how SLIM is difference from TOPS.
       - How SLIM contributes to TOPS objectives.
+      - e.g. How it contributes to permissive license?
+    - As we engage with more community, would/should this SLIM community meeting be public? Would this slow down these bi-weekly meetings? It needs to scale out in a different way as we branch out.
+      - Meeting notes and Slack (linked to AMMOS) are already public.
+      - This will be more relevant as we engage with external-to-JPL projects.
 
-  - slim-starterkit-python template for JPL GHE innersource projects? (Godwin Shen) [#175](https://github.com/NASA-AMMOS/slim/issues/175)
+  - NASA Software Slack org that is open
+    - Would NASA AMMOS be willing to host this?
+    - AMMOS Slack is currently free-tier (therefore limits to 10K messages rolling)
+    - What about public github discussions that is open?
+    - Slack is targeting a different velocity of discussion.
+
 
   - feedback on RAPIDS-related expectations.md and code of conduct, governance ([work in progress](https://github.com/yunks128/slim/blob/main/docs/guides/governance/contributions/code-of-conduct/EXPECTATIONS.md))[ issue #173](https://github.com/NASA-AMMOS/slim/issues/173)
 
