@@ -62,6 +62,13 @@
 
 
   - feedback on RAPIDS-related expectations.md and code of conduct, governance ([work in progress](https://github.com/yunks128/slim/blob/main/docs/guides/governance/contributions/code-of-conduct/EXPECTATIONS.md))[ issue #173](https://github.com/NASA-AMMOS/slim/issues/173)
+    - How a project conducts open research?
+    - existing code of conduct was mainly focusing on behavioral aspects.
+    - How projects can communicate how researchers reuse code, attribution, and expectations of collaboration.
+    - Cedric pitched this to Crawford. Should this be in a code of conduct, or expectations md?
+    - Can we find other researchers who are conducting this with TOPS?
+      - Should we post these questions on TOPS?
+
 
   - [New Process Improvement Need]: Continuous Delivery
 [#69](https://github.com/NASA-AMMOS/slim/issues/69#issuecomment-2386755106)
