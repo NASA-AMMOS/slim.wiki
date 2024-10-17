@@ -31,7 +31,7 @@
   - MAAP infusion efforts
     - share new infusion and get suggestions from community
 
-  - slim-starterkit-python template for JPL GHE innersource projects? (Godwin Shen)
+  - slim-starterkit-python template for JPL GHE innersource projects? (Godwin Shen) [#175](https://github.com/NASA-AMMOS/slim/issues/175)
 
   - feedback on RAPIDS-related expectations.md and code of conduct, governance ([work in progress](https://github.com/yunks128/slim/blob/main/docs/guides/governance/contributions/code-of-conduct/EXPECTATIONS.md))[ issue #173](https://github.com/NASA-AMMOS/slim/issues/173)
 
