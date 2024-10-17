@@ -40,7 +40,7 @@
      - potential next steps?
        - Finalize Repository and Naming Conventions
          - Several repository and naming conventions are outlined (e.g., PyPI, DockerHub, Maven).
-         - Confirm and document the agreed-upon repository choices, especially for large datasets. Need to decide whether AWS CodeArtifact should be integrated or rejected.
+         - Confirm and document the agreed-upon repository choices, especially for large datasets (Zenodo, Science Data Bank, etc.). Need to decide whether AWS CodeArtifact should be integrated or rejected.
        - Automation for CI/CD Pipeline
          - The primary need is to automate the build and push processes to the chosen repositories. GitHub Actions/Workflows is the suggested tool.
          - Create and share reusable workflow templates for common repositories like PyPI, Maven, and DockerHub.
