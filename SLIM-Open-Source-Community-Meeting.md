@@ -96,8 +96,9 @@
      - Other projects have elements of this. Should we check with them? e.g. MIPL, NISAR, SWOT, OPERA, SMAP, etc.
      - This seems to be a large ticket. Should it be broken up into smaller items? different guides from CD, CI, CD
      - Prior approach is smaller concrete implementations and write guide for each.
-
-
+     - How do we do full integration of the steps of CI, CD, CT, CD?
+     - How to accommodate different approaches? Keep it at ghig level
+     - Solicite inputs from Mighty Devs community?
 
 # October 3rd, 2024
 ## Agenda
