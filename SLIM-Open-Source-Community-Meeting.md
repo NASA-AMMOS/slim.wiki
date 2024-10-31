@@ -34,7 +34,7 @@
 
 - News & Activity
 
-  - SLIM Leaderboard overall scoring & nightly scanning repos: https://github.com/NASA-AMMOS/slim-leaderboard/blob/main/examples/slim-maap-config-leaderboard.md
+  - SLIM Leaderboard overall scoring & nightly scanning repos. 
     - includes statistics of compliance.
       - e.g. https://github.com/NASA-AMMOS/slim-leaderboard/blob/main/examples/slim-maap-config-leaderboard.md#summary-statistics
 
