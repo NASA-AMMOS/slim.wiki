@@ -49,6 +49,7 @@
 - suggestions from community:
 
   - python-starter-kit (@John Engelke): https://github.com/NASA-AMMOS/slim/issues/167#issuecomment-2420285708
+  - Introducing trusted publishing (pull request): https://github.com/NASA-AMMOS/slim-starterkit-python/pull/16/files#r1824835342
 
   - NASA Software Slack org that is open (Paul)
     - Would NASA AMMOS be willing to host this?
