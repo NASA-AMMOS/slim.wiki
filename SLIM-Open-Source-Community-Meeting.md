@@ -1,3 +1,14 @@
+# October 17, 2024
+## Agenda
+
+- News & Activity
+  - SLIM Leaderboard overall scoring & nightly scanning repos: https://github.com/NASA-AMMOS/slim-leaderboard/blob/main/examples/slim-maap-config-leaderboard.md
+  - python-starter-kit (@John Engelke): https://github.com/NASA-AMMOS/slim/issues/167#issuecomment-2420285708
+
+- suggestions from community:
+
+
+
 # parking lot
 - RAPID: expectations.md and code of conduct, governance ([work in progress](https://github.com/yunks128/slim/blob/main/docs/guides/governance/contributions/code-of-conduct/EXPECTATIONS.md)) [issue #173](https://github.com/NASA-AMMOS/slim/issues/173)
   - started a [document of expectation/code of conduct](https://github.com/yunks128/slim/blob/main/docs/guides/governance/contributions/code-of-conduct/EXPECTATIONS.md) for open science to reflect our current discussion in this issue: https://github.com/NASA-AMMOS/slim/issues/173
