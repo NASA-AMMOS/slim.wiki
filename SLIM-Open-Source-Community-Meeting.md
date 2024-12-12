@@ -1,3 +1,33 @@
+# December 12, 2024  
+## Agenda  
+
+- News & Activity  
+
+  - **New Process Improvement: Continuous Delivery (#69)**  
+    - GitHub link: [[Continuous Delivery Issue #69](https://github.com/NASA-AMMOS/slim/issues/69#issuecomment-2386755106)]
+    - Goals:  
+      - Iterate on feedback with the SLIM community  
+
+  - **Open Source Web Presence: LLM-Based Content Generation**  
+    - Context:  
+      - A significant number of science algorithm users may benefit more from this feature compared to project developers.  
+      - The LLM-based content generation feature of SLIM might add greater value than the best practices repository generation. 
+      - There is an evident demand among science team algorithm developers, especially more than CS-oriented developers.  
+
+    - Objectives:  
+      - Prototype **SLIM CLI LLM Docusaurus** generation process  
+    - Explore potential use cases:  
+      - **HySDS**  
+        - Prototype website: [[HySDS GitHub](https://github.com/yunks128/hysds.github.io)]  
+      - **MAAP**  
+        - Prototype website: [[MAAP GitHub](https://github.com/yunks128/icesat2_boreal-docusaurus)]
+      - **VICAR**  
+        - Explore Markdown conversion from PDF user guides.  
+        - Prototype: [[VICAR Quick Start Guide](https://github.com/yunks128/VICAR/blob/master/vos/docsource/vicar/VICAR_Quick_Start_Guide_5.0.md)] 
+
+- Suggestions from the Community 
+
+
 
 # parking lot
 
