@@ -7,8 +7,12 @@
     - GitHub link: [[Continuous Delivery Issue #69](https://github.com/NASA-AMMOS/slim/issues/69#issuecomment-2386755106)]
     - Goals:  
       - Iterate on feedback with the SLIM community  
+    - Next steps:
+      - provide real world examples (slim-cli, slim-leaderboard -> pypi project) 
+      - provide Github Actions Workflow template 
 
   - **Open Source Web Presence: LLM-Based Content Generation**  
+
     - Context:  
       - A significant number of science algorithm users may benefit more from this feature compared to project developers.  
       - The LLM-based content generation feature of SLIM might add greater value than the best practices repository generation. 
@@ -21,13 +25,23 @@
         - Prototype website: [[HySDS GitHub](https://github.com/yunks128/hysds.github.io)]  
       - **MAAP**  
         - Prototype website: [[MAAP GitHub](https://github.com/yunks128/icesat2_boreal-docusaurus)]
+        - 
       - **VICAR**  
         - Explore Markdown conversion from PDF user guides.  
         - Prototype: [[VICAR Quick Start Guide](https://github.com/yunks128/VICAR/blob/master/vos/docsource/vicar/VICAR_Quick_Start_Guide_5.0.md)] 
 
+
 - Suggestions from the Community 
+  - Time zone for the meeting invite 
+  - Ready for external folks to join! 
+  - Jeff Leach: AWS event recap
+    - NASA ongoing effort: Claude 3.5 for code generation for AWS Bedrock 
+    - More interested in open source code generation
 
-
+- Next steps:  
+  - provide documentation on downloading local models (big models like llama3.1 405b parameters) 
+  - short video for introduction, or mightydev presentation (install llama, slim-cli, etc., targeting local models) -> write a issue ticket 
+  - hard to run a model for scientists -> we should make it easier, more accessible. 
 
 # parking lot
 
