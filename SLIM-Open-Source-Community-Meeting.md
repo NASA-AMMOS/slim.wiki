@@ -38,7 +38,18 @@
       - Cedric: _"The concept I had in mind for EXPECTATIONS.md is more along the lines of outlining how to sustainably work together with the software authors, in the special case for which the authors are scientific researchers whose research is competitively funded."_
         - long the lines of, _"If you find our software helpful, consider collaborating with us so we can advance science together."_
       - "European Code of Conduct for Research Integrity": _"All partners formally agree at the start of their collaboration on expectations and standards concerning research integrity, on the laws and regulations that will apply, on protection of the intellectual property of collaborators, and on procedures for handling conflicts and possible cases of misconduct."_
+      - recent federal policies included DEI guidance on code of conduct.
+        - Is there guidance from NASA on this?
+      - The original gap was more on Collaborative Expectations,  and less on existing code of conduct integrity.
+        - More focused on perspective of science user community.
+        - for Collaborative Expectations, can we add context on clarifying research expectation.
+      - Is this out of scope for SLIM?
+        - We are here for technical guidance.
+        - These are also part of SLIM guides, templates, etc.
+        - Science community here has this issue on expected collaboration and code of conduct.
+      - Can assess how much of this is covered with TOPS Code Of Conduct, get some momentum in tat direction.
     - slim-leaderboard : can scan which best practices are missing in Routing Application for Parallel computatIon of Discharge (RAPID) : https://github.com/c-h-david/
+      - not yet included in slim-leaderboard but can include.
 
 
   - **Release - Process Improvement: Continuous Delivery (#69)**  
@@ -48,9 +59,20 @@
       - https://nasa-ammos.github.io/slim/docs/guides/software-lifecycle/continuous-delivery/#5-github-actions-workflow-example-for-pypi-project-continuous-delivery
     - new working template for Docker Hub Continuous Delivery
       - https://github.com/NASA-AMMOS/slim/issues/69#issuecomment-2608849194
+    - w.r.t. anaconda licensing issues, what about delivery to conda-forge ?
+      - independent of potential JPL-wide site license for Anaconda, projects may benefit from continuous delivery to conda-forge, miniforge, etc.
+    - existing missions like NISAR/SWOT also use packages and intenral Artifactory. Similarly, Unity/MDPS uses DockerHub, Dockstore, ECR, and so may provide some feedback #69.
+
 
   - **New Process Improvement: Continuous Deployment #68**  
     - GitHub link: [[Continuous Deployment Issue #68](https://github.com/NASA-AMMOS/slim/issues/68#issuecomment-2608552308)]
+    - focus for SLIM could be in generalizing the best practices from these technology-specific approaches.
+    - examples of how to apply tool-specific examples.
+    - importance of getting more than one example in practice.
+      - NISAR is working specifically on lowering downtime in blue/green deployment--focusing on ES/OpenSearch CCR (cross-cluster replication)
+      - SWOT
+      - any others that are different from these SDSes?
+
 
   - **Open Source Web Presence: LLM-Based Content Generation**  
     - Context:  
@@ -89,6 +111,7 @@
         - Security: Security considerations and guidelines
         - **FAQ**
         - **Community**
+      - this can be part of an agentic workflow in the newer LLM models. it can handle these steps.
     - provide documentation on downloading local models (big models like llama3.1 405b parameters) 
     - short video for introduction, or mightydev presentation (install llama, slim-cli, etc., targeting local models) -> write a issue ticket 
     - hard to run a model for scientists -> we should make it easier, more accessible. 
