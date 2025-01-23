@@ -1,6 +1,5 @@
 # parking lot
 
-
 - [Multiple Governance Models #170](https://github.com/NASA-AMMOS/slim/pull/170)
        - https://nasa-ammos.github.io/slim/docs/guides/governance/governance-model/
        - “Recommending three governance models to handle full scope of governance needs institutionally at NASA.”
@@ -23,6 +22,8 @@
     - We can clarify how SLIM is difference from TOPS.
 
  - existing CI/CD approaches (Galen)
+
+ - other infusions
 
 
 # January 23, 2025
