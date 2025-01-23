@@ -1,8 +1,5 @@
 # parking lot
 
-- RAPID: expectations.md and code of conduct, governance ([work in progress](https://github.com/yunks128/slim/blob/main/docs/guides/governance/contributions/code-of-conduct/EXPECTATIONS.md)) [issue #173](https://github.com/NASA-AMMOS/slim/issues/173)
-  - started a [document of expectation/code of conduct](https://github.com/yunks128/slim/blob/main/docs/guides/governance/contributions/code-of-conduct/EXPECTATIONS.md) for open science to reflect our current discussion in this issue: https://github.com/NASA-AMMOS/slim/issues/173
-  - slim-leaderboard : can scan which best practices are missing in RAPID: https://github.com/c-h-david/rapid
 
 - [Multiple Governance Models #170](https://github.com/NASA-AMMOS/slim/pull/170)
        - https://nasa-ammos.github.io/slim/docs/guides/governance/governance-model/
@@ -12,20 +9,20 @@
           - Initial governance model was small size. New recommendation includes three types.
           - Is there an IDS project other than small that could infuse this?
 
-  - slim-starterkit-python template for JPL GHE innersource projects? (Godwin Shen) [#175](https://github.com/NASA-AMMOS/slim/issues/175)
+- slim-starterkit-python template for JPL GHE innersource projects? (Godwin Shen) [#175](https://github.com/NASA-AMMOS/slim/issues/175)
 
-  - Cookiecutter (Lewis McGibbney)
+- Cookiecutter (Lewis McGibbney)
        - https://github.com/cookiecutter/cookiecutter
        - A cross-platform command-line utility that creates projects from cookiecutters (project templates), e.g. Python package projects, C projects.
 
-  - NASA Software Slack org that is open
+ - NASA Software Slack org that is open
     - Would NASA AMMOS be willing to host this?
     - AMMOS Slack is currently free-tier (therefore limits to 10K messages rolling)
 
-  - SLIM engagement with TOPS
+ - SLIM engagement with TOPS
     - We can clarify how SLIM is difference from TOPS.
 
-  - existing CI/CD approaches (Galen)
+ - existing CI/CD approaches (Galen)
 
 
 # January 22, 2025
@@ -35,7 +32,11 @@
     - Cedric finally received funding (initially Caltech risk funding) and planning to start next week.
     - will include 0.1 FTE for SLIM!
     - project is being reshaped into a multi-center proposal with Cedric David (JPL), Sujay Kumar (GSFC) and Chris Haines (MSFC).
- 
+    - expectations.md and code of conduct, governance ([work in progress](https://github.com/yunks128/slim/blob/main/docs/guides/governance/contributions/code-of-conduct/EXPECTATIONS.md)) [issue #173](https://github.com/NASA-AMMOS/slim/issues/173)
+      - started a [document of expectation/code of conduct](https://github.com/yunks128/slim/blob/main/docs/guides/governance/contributions/code-of-conduct/EXPECTATIONS.md) for open science to reflect our current discussion in this issue: https://github.com/NASA-AMMOS/slim/issues/173
+    - slim-leaderboard : can scan which best practices are missing in RAPID: https://github.com/c-h-david/rapid
+
+
   - **Release - Process Improvement: Continuous Delivery (#69)**  
     - GitHub link: [[Continuous Delivery Issue #69](https://github.com/NASA-AMMOS/slim/issues/69#issuecomment-2386755106)]
     - see https://nasa-ammos.github.io/slim/docs/guides/software-lifecycle/continuous-delivery/
