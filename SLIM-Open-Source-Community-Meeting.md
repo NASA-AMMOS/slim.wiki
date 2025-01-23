@@ -31,13 +31,16 @@
 # January 22, 2025
 ## Agenda  
 
-  - ES2A Making Satellite Surface Water Hydrology Actionable for Science and Society
-    - Cedric finally received funding and planning to start next week.
+  - **ES2A Making Satellite Surface Water Hydrology Actionable for Science and Society**
+    - Cedric finally received funding (initially Caltech risk funding) and planning to start next week.
     - will include 0.1 FTE for SLIM!
+    - project is being reshaped into a multi-center proposal with Cedric David (JPL), Sujay Kumar (GSFC) and Chris Haines (MSFC).
  
   - **Release - Process Improvement: Continuous Delivery (#69)**  
     - GitHub link: [[Continuous Delivery Issue #69](https://github.com/NASA-AMMOS/slim/issues/69#issuecomment-2386755106)]
     - see https://nasa-ammos.github.io/slim/docs/guides/software-lifecycle/continuous-delivery/
+    - includes GitHub Actions Workflow Example for PyPI Project Continuous Delivery
+      - https://nasa-ammos.github.io/slim/docs/guides/software-lifecycle/continuous-delivery/#5-github-actions-workflow-example-for-pypi-project-continuous-delivery
 
   - **New Process Improvement: Continuous Deployment #68**  
     - GitHub link: [[Continuous Deployment Issue #68](https://github.com/NASA-AMMOS/slim/issues/68#issuecomment-2608552308)]
