@@ -45,6 +45,8 @@
     - see https://nasa-ammos.github.io/slim/docs/guides/software-lifecycle/continuous-delivery/
     - includes GitHub Actions Workflow Example for PyPI Project Continuous Delivery
       - https://nasa-ammos.github.io/slim/docs/guides/software-lifecycle/continuous-delivery/#5-github-actions-workflow-example-for-pypi-project-continuous-delivery
+    - new working template for Docker Hub Continuous Delivery
+      - https://github.com/NASA-AMMOS/slim/issues/69#issuecomment-2608849194
 
   - **New Process Improvement: Continuous Deployment #68**  
     - GitHub link: [[Continuous Deployment Issue #68](https://github.com/NASA-AMMOS/slim/issues/68#issuecomment-2608552308)]
