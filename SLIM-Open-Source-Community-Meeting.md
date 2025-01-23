@@ -25,7 +25,7 @@
  - existing CI/CD approaches (Galen)
 
 
-# January 22, 2025
+# January 23, 2025
 ## Agenda  
 
   - **ES2A Making Satellite Surface Water Hydrology Actionable for Science and Society**
