@@ -34,6 +34,9 @@
     - project is being reshaped into a multi-center proposal with Cedric David (JPL), Sujay Kumar (GSFC) and Chris Haines (MSFC).
     - expectations.md and code of conduct, governance ([work in progress](https://github.com/yunks128/slim/blob/main/docs/guides/governance/contributions/code-of-conduct/EXPECTATIONS.md)) [issue #173](https://github.com/NASA-AMMOS/slim/issues/173)
       - started a [document of expectation/code of conduct](https://github.com/yunks128/slim/blob/main/docs/guides/governance/contributions/code-of-conduct/EXPECTATIONS.md) for open science to reflect our current discussion in this issue: https://github.com/NASA-AMMOS/slim/issues/173
+      - Cedric: _"The concept I had in mind for EXPECTATIONS.md is more along the lines of outlining how to sustainably work together with the software authors, in the special case for which the authors are scientific researchers whose research is competitively funded."_
+        - long the lines of, _"If you find our software helpful, consider collaborating with us so we can advance science together."_
+      - "European Code of Conduct for Research Integrity": _"All partners formally agree at the start of their collaboration on expectations and standards concerning research integrity, on the laws and regulations that will apply, on protection of the intellectual property of collaborators, and on procedures for handling conflicts and possible cases of misconduct."_
     - slim-leaderboard : can scan which best practices are missing in RAPID: https://github.com/c-h-david/rapid
 
 
