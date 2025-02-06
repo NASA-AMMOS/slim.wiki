@@ -12,6 +12,21 @@
       - How to reduce deployments down to ~5-minutes
       - Generate strategy of decouping more of ball of state from key microservices. This will allow for smoother blue/green deployment.
     - any others that are different from these SDSes?
+    - There is a large delta from generalized deployment to blue/green deployment
+      - Suggestion for clarifying the purpose and need of each recommendation.
+      - categories for different project types
+    - Avoid human-in-the-loop approaches
+    - SRL
+      - downtime deployment with Kubernetes + ArgoCD -
+https://jpltube.jpl.nasa.gov/watch?v=POtCNS
+      - K8s facilitated deployment
+      - software that managements deployment--even in runtime.
+    - How can we advanced projects to more zero-downtime during updates
+    - Kubernetes may not support all kinds of software.
+      - Dependency on Helm, so limited to K8s-based deployments.
+    - Terraform can help managed the AWS glue layer
+    - Even guidance of selection of technologies for automation would be useful.
+
 
   - **ES2A Making Satellite Surface Water Hydrology Actionable for Science and Society**
     - kick off meeting
