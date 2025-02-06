@@ -62,7 +62,13 @@ https://jpltube.jpl.nasa.gov/watch?v=POtCNS
     - Follow-up on improvements for AI-generated Docusaurus documentation
     - HySDS Update https://hysds.github.io/
     - WaterView/RiverView https://yunks128.github.io/NASA-WaterView/
-
+    - suggestion to have different persona targets
+      - similar to the existing sections on "for developer" and "for operators",
+      - "for science algorithm developer"
+    - planning to use templatize LLM prompt to generate each section.
+    - current use case is to use SLIM upfront to provide the bootstrap upfront--as this is the main pain points currently.
+    - generated content would go into branch.
+    - ensure of handling software versions and documentation to versions.
 
 
 # January 23, 2025
