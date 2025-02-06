@@ -1,29 +1,33 @@
-# parking lot
 
-- [Multiple Governance Models #170](https://github.com/NASA-AMMOS/slim/pull/170)
-       - https://nasa-ammos.github.io/slim/docs/guides/governance/governance-model/
-       - “Recommending three governance models to handle full scope of governance needs institutionally at NASA.”
-          - Governance model infusion to medium or large size teams
-       - Infusion
-          - Initial governance model was small size. New recommendation includes three types.
-          - Is there an IDS project other than small that could infuse this?
+# February 6, 2025
+## Agenda  
 
-- slim-starterkit-python template for JPL GHE innersource projects? (Godwin Shen) [#175](https://github.com/NASA-AMMOS/slim/issues/175)
+  - **New Process Improvement: Continuous Deployment #68**  
+    - updates and feedback on initial draft guide on continuous deployment at https://github.com/NASA-AMMOS/slim/issues/68#issuecomment-2608552308
+    - NISAR
+      - blue/green deployment--focusing on ES/OpenSearch blue/green deployments. 
+    - SWOT
+      - initial blue/green deployments in use
+    - any others that are different from these SDSes?
 
-- Cookiecutter (Lewis McGibbney)
-       - https://github.com/cookiecutter/cookiecutter
-       - A cross-platform command-line utility that creates projects from cookiecutters (project templates), e.g. Python package projects, C projects.
+  - **ES2A Making Satellite Surface Water Hydrology Actionable for Science and Society**
+    - kick off meeting
+    - interest in using SLIM to bootstrap online website and documentation via LLM
+      - Routing Application for Parallel computatIon of Discharge (RAPID) : the modeling software
+        - Current RAPID website: http://rapid-hub.org/
+        - RAPID repository https://github.com/c-h-david/rapid
+      - WaterView - the ES2A project
+        - "Making Satellite Surface Water Hydrology Actionable for Science and Society"
+        - this does not yet have any online github presence and can benefit from AI-assisted bootstraping
 
- - NASA Software Slack org that is open
-    - Would NASA AMMOS be willing to host this?
-    - AMMOS Slack is currently free-tier (therefore limits to 10K messages rolling)
+  - ** Local LLaMA Integration **
+    - Installing via pip install slim-cli
 
- - SLIM engagement with TOPS
-    - We can clarify how SLIM is difference from TOPS.
+  - ** New improvements for AI-assisted docusaurus website / documentation for open source projects **
+    - Follow-up on improvements for AI-generated Docusaurus documentation
+    - HySDS Update https://hysds.github.io/
+    - WaterView/RiverView https://yunks128.github.io/NASA-WaterView/
 
- - existing CI/CD approaches (Galen)
-
- - other infusions
 
 
 # January 23, 2025
