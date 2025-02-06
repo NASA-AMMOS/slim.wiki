@@ -67,8 +67,10 @@ https://jpltube.jpl.nasa.gov/watch?v=POtCNS
       - "for science algorithm developer"
     - planning to use templatize LLM prompt to generate each section.
     - current use case is to use SLIM upfront to provide the bootstrap upfront--as this is the main pain points currently.
-    - generated content would go into branch.
-    - ensure of handling software versions and documentation to versions.
+    - Review processing
+      - Generated content would go into branch.
+    - Versioning
+      - Ensure of handling software versions and documentation to versions.
 
 
 # January 23, 2025
