@@ -32,7 +32,16 @@ https://jpltube.jpl.nasa.gov/watch?v=POtCNS
     - Testing
       - Need to consider testing aspects to how the blue/green deployments are done. to enable testing different versions in various venues.
     - Making automaton of deployment and testing should be considered more up front.
-
+      - automate deployment early, and also automate the testing of "multi environment", to prove environment-agnostic IaC
+    - Best practices for handling environment variables to allow for easier transitioning of deployments.
+      - Unity using AWS SSM for this
+    - A life-cycle approach?
+      - what recommendations would be needed and at what phase of project? what is needed up-front, vs during dev, vs at I&T, vs when in ops.
+    - Lessons Learned on SSM
+      - DataDrive had scaling issues with AWS SSM from lamda
+        - caching on lambda could also help.
+      - Old SRL deployment process diagram that may be helpful
+    - Decouple technologies from general guidance.
 
 
 
