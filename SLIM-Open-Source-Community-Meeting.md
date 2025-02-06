@@ -26,6 +26,14 @@ https://jpltube.jpl.nasa.gov/watch?v=POtCNS
       - Dependency on Helm, so limited to K8s-based deployments.
     - Terraform can help managed the AWS glue layer
     - Even guidance of selection of technologies for automation would be useful.
+    - Can also decompose the guide into different platforms, tooling, design of data/services, etc.
+    - Unity
+      - similar goals of updating the services but not the "data-base". need best practices for this.
+    - Testing
+      - Need to consider testing aspects to how the blue/green deployments are done. to enable testing different versions in various venues.
+    - Making automaton of deployment and testing should be considered more up front.
+
+
 
 
   - **ES2A Making Satellite Surface Water Hydrology Actionable for Science and Society**
