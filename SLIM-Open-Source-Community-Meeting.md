@@ -20,10 +20,10 @@
         - "Making Satellite Surface Water Hydrology Actionable for Science and Society"
         - this does not yet have any online github presence and can benefit from AI-assisted bootstraping
 
-  - ** Local LLaMA Integration **
+  - **Local LLaMA Integration**
     - Installing via pip install slim-cli
 
-  - ** New improvements for AI-assisted docusaurus website / documentation for open source projects **
+  - **New improvements for AI-assisted docusaurus website / documentation for open source projects**
     - Follow-up on improvements for AI-generated Docusaurus documentation
     - HySDS Update https://hysds.github.io/
     - WaterView/RiverView https://yunks128.github.io/NASA-WaterView/
