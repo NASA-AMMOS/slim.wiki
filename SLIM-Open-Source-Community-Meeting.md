@@ -8,6 +8,9 @@
       - blue/green deployment--focusing on ES/OpenSearch blue/green deployments. 
     - SWOT
       - initial blue/green deployments in use
+    - Joint approach being looked into.
+      - How to reduce deployments down to ~5-minutes
+      - Generate strategy of decouping more of ball of state from key microservices. This will allow for smoother blue/green deployment.
     - any others that are different from these SDSes?
 
   - **ES2A Making Satellite Surface Water Hydrology Actionable for Science and Society**
