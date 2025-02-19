@@ -4,9 +4,10 @@
   - **New Process Improvement: Continuous Deployment #68**  
     - updates and feedback on initial draft guide on continuous deployment at https://github.com/NASA-AMMOS/slim/issues/68#issuecomment-2608552308
 
-  - **SLIM infusion of AI-assisted document generation - RiverView and RAPID**
-
-  - **SLIM infusion of AI-assisted document generation - HySDS**
+  - **community feedback on updates post AI-assisted document generation**
+    - related to yml to github action
+    - RiverView and RAPID
+    - HySDS
 
 
 # February 6, 2025
