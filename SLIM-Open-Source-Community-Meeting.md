@@ -9,6 +9,8 @@
          - index management that facilities cluster deployment.
        - AWS SSM
          - naming schemes
+       - Containers for deployment
+
 
   - **community feedback on updates post AI-assisted document generation**
     - related to yml to github action
