@@ -18,8 +18,13 @@
 
   - **community feedback on updates post AI-assisted document generation**
     - Best practices for maintenance of web presence --after they have used SLIM CLI for AI-assisted document generation
-      - For documentation, some projects do not have PR overhead for review for updates. Code is different.
-    - Related to yml to github action
+      - For documentation, some projects do not have PR overhead for review for updates. Code is different. PRs are not the solution to everything.
+      - Would other compliance be also applicable? e.g. 508?
+        - Unity pushes documentation straight to gitbooks.
+    - Messaging that these AI-assisted documentation is not intended to be full-on replacement for website.
+    - started kit should include other automation needed for this.
+      - yml to github action
+    - Infusion starting points to mature before expanding to other projects
       - RiverView and RAPID
       - HySDS
     - 
