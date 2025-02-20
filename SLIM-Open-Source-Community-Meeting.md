@@ -13,13 +13,16 @@
        - K8s
          - Containers for deployment of micro-services
      - starter-kit for deployment a hello world project that does CI, CD, 
-
-
+       - Maven may had similar concepts: https://maven.apache.org/guides/introduction/introduction-to-archetypes.html
+       - Archetype is a Maven project templating toolkit
 
   - **community feedback on updates post AI-assisted document generation**
-    - related to yml to github action
-    - RiverView and RAPID
-    - HySDS
+    - Best practices for maintenance of web presence --after they have used SLIM CLI for AI-assisted document generation
+      - For documentation, some projects do not have PR overhead for review for updates. Code is different.
+    - Related to yml to github action
+      - RiverView and RAPID
+      - HySDS
+    - 
 
 
 # February 6, 2025
