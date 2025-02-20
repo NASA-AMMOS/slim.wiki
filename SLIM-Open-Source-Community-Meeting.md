@@ -8,8 +8,12 @@
        - ElasticSearch/OpenSearch
          - index management that facilities cluster deployment.
        - AWS SSM
+         - information store approaches
          - naming schemes
-       - Containers for deployment
+       - K8s
+         - Containers for deployment of micro-services
+     - starter-kit for deployment a hello world project that does CI, CD, 
+
 
 
   - **community feedback on updates post AI-assisted document generation**
