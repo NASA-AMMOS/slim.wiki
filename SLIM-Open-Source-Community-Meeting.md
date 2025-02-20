@@ -3,6 +3,12 @@
 
   - **New Process Improvement: Continuous Deployment #68**  
     - updates and feedback on initial draft guide on continuous deployment at https://github.com/NASA-AMMOS/slim/issues/68#issuecomment-2608552308
+    - target not just guides, but templates
+    - can target specifics for different technologies
+       - ElasticSearch/OpenSearch
+         - index management that facilities cluster deployment.
+       - AWS SSM
+         - naming schemes
 
   - **community feedback on updates post AI-assisted document generation**
     - related to yml to github action
