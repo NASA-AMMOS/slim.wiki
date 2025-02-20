@@ -19,8 +19,11 @@
   - **community feedback on updates post AI-assisted document generation**
     - Best practices for maintenance of web presence --after they have used SLIM CLI for AI-assisted document generation
       - For documentation, some projects do not have PR overhead for review for updates. Code is different. PRs are not the solution to everything.
+      - We want to encourage people to write documentation. This tool and template will help with this.
       - Would other compliance be also applicable? e.g. 508?
         - Unity pushes documentation straight to gitbooks.
+      - The risk of updating public website is higher than internal wiki. So need to provide guidance on these processes and procedures.
+      - SLIM should help empower projects, not tell them how to do their jobs.
     - Messaging that these AI-assisted documentation is not intended to be full-on replacement for website.
     - started kit should include other automation needed for this.
       - yml to github action
