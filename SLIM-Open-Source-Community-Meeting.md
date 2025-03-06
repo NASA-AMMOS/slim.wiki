@@ -49,7 +49,7 @@ https://github.com/NASA-AMMOS/slim-cd-starterkit
     - Strategy can include linking to many existing starter kits. We do not need to do it all. And collect contributions.
       - Example hello world CI/CD tutorial: https://www.atlassian.com/devops/continuous-delivery-tutorials/continuous-deployment-tutorial
       - Example starter kit: https://github.com/kriasoft/react-starter-kit "The web's most popular Jamstack front-end template (boilerplate) for building web applications with React"
-    - The AI-assisted approaches were very helpful to run locally on laptop.
+    - The AI-assisted approaches were very helpful to run locally on laptop/desktop.
 
   - **How can users infuse SLIM on their own?**
     - Hook: Science algorithm developer users are not as experienced in usage of these tools as platform developers. There is a great gap and therefore great potential impact from SLIM automation and best practices guides.
