@@ -1,3 +1,29 @@
+# March 6, 2025
+## Agenda  
+  - **Return of Rishi**
+    - Expecting SLIM project to return back to normal FTE levels of activities
+    - for SLIM Open Source Community Meeting, should we try rotating meeting hosts?
+
+  - **New Process Improvement: Continuous Deployment #68**  
+    - Draft in progress: https://github.com/NASA-AMMOS/slim/blob/continuous-deployment/docs/guides/software-lifecycle/continuous-deployment/readme.md
+    - Continuous Deployment Starterkit ("Hello World") draft in progress:
+https://github.com/NASA-AMMOS/slim-cd-starterkit
+
+  - **How can users infuse SLIM on their own?**
+    - Hook: Science algorithm developer users are not as experienced in usage of these tools as platform developers. There is a great gap and therefore great potential impact from SLIM automation and best practices guides.
+
+  -**SLIM leaderboard results and guidance from there -- SLIM Chatbot ?**
+    - Can help guide users for areas where they scored <100% on leaderboard
+    - Can leverage on-premise “local” GPUs on Gattacca2
+      - Connected via port-forward into Gattacca2’s GPU running local llama 
+    - https://wiki.jpl.nasa.gov/display/hpc/Local+Gen+AI+Web+Interface+Setup+on+HPC 
+
+   -**Updates and feedback from AI-assisted documentation and website generation**
+    - Rapid
+    - Rapid2
+    - RiverView (the project. coming soon from Cedric’s new project. Opportunity for SLIM)
+
+
 # February 20, 2025
 ## Agenda  
 
