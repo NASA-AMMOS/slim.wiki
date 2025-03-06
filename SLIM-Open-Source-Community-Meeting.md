@@ -1,27 +1,76 @@
 # March 6, 2025
 ## Agenda  
+  - **SLIM funding**
+    - funding for SLIM ends this FY25
+    - but asking for extension to FY26
+      - one-pager writeup
+      - ask for projects to get a few sentences quotes of how SLIM is useful
+    - SpaceOps paper in the works
+      - deadline will likely be extended to April 4, 2025
+      - note that travel will be restricted
+      - more NASA restrictions will be in place for travel considerations
+
   - **Return of Rishi**
     - Expecting SLIM project to return back to normal FTE levels of activities
-    - for SLIM Open Source Community Meeting, should we try rotating meeting hosts?
+
+  - **For SLIM Open Source Community Meeting, should we try rotating meeting hosts?**
+    - Idea of these community meetings was discussions with projects
+    - Volunteers for running meeting agenda?
+      - Allows volunteers to get provide insights too from running meeting.
+    - Can include others into this meeting as well.
+    - Can also get meeting invites out to broader audience.
+      - e.g. John Mastron (ITSD) for getting involved with cyber aspects.
+    - can also try turning on Teams transcriptions
 
   - **New Process Improvement: Continuous Deployment #68**  
     - Draft in progress: https://github.com/NASA-AMMOS/slim/blob/continuous-deployment/docs/guides/software-lifecycle/continuous-deployment/readme.md
     - Continuous Deployment Starterkit ("Hello World") draft in progress:
 https://github.com/NASA-AMMOS/slim-cd-starterkit
+    - What is best strategy for these starter-kits? e.g. generalized starter-kits to capture many use cases? or focused use case kits?
+      - Keep it simple
+        - Focus on one example of continuous delivery and continuous deployment example.
+        - Smallest step possible.
+      - What is deployable--by us?
+      - For deployment, what can be handed off to users to use?
+      - Less guides and more automation usable artifacts.
+    - How to capture nuances of deployment such as deployment for I&T, blue/green rollout, in-place version updates, etc?
+    - Can the guides be helpful if do not reference specific technologies?
+    - We can start with the high-level best practices and strategy guides, then complement with simple technology-specific starter kits.
+    - Strategy can include linking to many existing starter kits. We do not need to do it all. And collect contributions.
+      - Example hello world CI/CD tutorial: https://www.atlassian.com/devops/continuous-delivery-tutorials/continuous-deployment-tutorial
+      - Example starter kit: https://github.com/kriasoft/react-starter-kit "The web's most popular Jamstack front-end template (boilerplate) for building web applications with React"
+    - The AI-assisted approaches were very helpful to run locally on laptop.
 
   - **How can users infuse SLIM on their own?**
     - Hook: Science algorithm developer users are not as experienced in usage of these tools as platform developers. There is a great gap and therefore great potential impact from SLIM automation and best practices guides.
+    - use of local LLM to assist users of infused use.
 
   - **SLIM leaderboard results and guidance from there -- SLIM Chatbot ?**
     - Can help guide users for areas where they scored <100% on leaderboard
     - Can leverage on-premise “local” GPUs on Gattacca2
       - Connected via port-forward into Gattacca2’s GPU running local llama 
-    - https://wiki.jpl.nasa.gov/display/hpc/Local+Gen+AI+Web+Interface+Setup+on+HPC 
+    - https://wiki.jpl.nasa.gov/display/hpc/Local+Gen+AI+Web+Interface+Setup+on+HPC
+      - Approach requires end-users of SLIM to also have Gattacca2 HPC account.
+      - Currently, only the web UI interface is exposed via the port forward.
+      - SLIM CLI use of LLM via port is not yet supported.
+        - Prototype could also access AMMOS' AWS Bedrock service in use.
+      - cyber implications with use of local/remote port forwarding
+    - Could MGSS host something like this to help lower barriers.
+    - AWS BedRock is also cheap...  ~$30/month
+    - A local hosted model can also be more compliant with security, PII, FISMA, etc. policies
+    - Future scenario of being able to add "SLIM tool" in OpenAI web UI.
+    - AMMOS funding for this would have to be framed as "prototype".
+    - We have already heard science users asking if they can continue to use this after the initial bootstrapping of documentation and website, but continually with their algorithm code updates.
+    - We are coming up with shared approaches ("standards") for this.
+    - We are determining automation for this.
+      - e.g. can we leverage existing uses of GitHub Actions?
 
-   - **Updates and feedback from AI-assisted documentation and website generation**
-     - Rapid
-     - Rapid2
-     - RiverView (the project. coming soon from Cedric’s new project. Opportunity for SLIM)
+   - **AI-assisted documentation and website generation**
+     - Updates and feedback from 
+       - Rapid
+       - Rapid2
+       - RiverView (the project. coming soon from Cedric’s new project. Opportunity for SLIM)
+     - This will be demoed to broader AMMOS program
 
 
 # February 20, 2025
