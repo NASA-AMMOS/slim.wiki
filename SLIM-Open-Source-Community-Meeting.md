@@ -1,3 +1,13 @@
+# March 13, 2025
+## Agenda  
+
+   - **AI-assisted documentation and website generation**
+     - Updates and feedback from 
+       - Rapid
+       - Rapid2
+       - RiverView (the project. coming soon from Cedric’s new project. Opportunity for SLIM)
+     - This will be demoed to broader AMMOS program
+
 # March 6, 2025
 ## Agenda  
   - **SLIM funding**
@@ -64,13 +74,6 @@ https://github.com/NASA-AMMOS/slim-cd-starterkit
     - We are coming up with shared approaches ("standards") for this.
     - We are determining automation for this.
       - e.g. can we leverage existing uses of GitHub Actions?
-
-   - **AI-assisted documentation and website generation**
-     - Updates and feedback from 
-       - Rapid
-       - Rapid2
-       - RiverView (the project. coming soon from Cedric’s new project. Opportunity for SLIM)
-     - This will be demoed to broader AMMOS program
 
 
 # February 20, 2025
